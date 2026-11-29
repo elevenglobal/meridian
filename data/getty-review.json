@@ -5749,7 +5749,7 @@
         "Assessment": "PCHR identifies Nour Qandil, Khaled Abu Seif and their infant daughter in the Deir al-Balah apartment strike. The AFP funeral is dated May 18. In an interview recorded by MADA, Nour’s brother said the family was asleep when the house was struck at about 3:45 a.m. and that there had been no warning. Timing and the total number of relatives killed vary across accounts.",
         "Incident evidence": "PCHR identifies Nour Qandil, Khaled Abu Seif and their infant daughter in the Deir al-Balah apartment strike. The AFP funeral is dated May 18. In an interview recorded by MADA, Nour’s brother said the family was asleep when the house was struck at about 3:45 a.m. and that there had been no warning. Timing and the total number of relatives killed vary across accounts.",
         "Israeli response and investigation": "PCHR alleged deliberate targeting. The public sources reviewed provide no case-specific Israeli rationale or published inquiry for this apartment strike.",
-        "Advance warning": "PCHR places the home in Bisharah. OCHA records a May 17 leaflet drop in Al Birkeh, with no established match to the home. The May 18 IDF map was posted on X at about 7:22 p.m. local, after the approximately 3:45 a.m. strike described by Nour Qandil's brother. He said the family had no warning.",
+        "Advance warning": "Advance notice for the family’s location remains unverified. PCHR places the home in Bisharah. The affected blocks listed in a contemporaneous May 15 repost omit the block containing Yafa Hospital, a mapped Bisharah landmark. The house itself has not been placed in a specific block, and delivery of the May 15 order to residents is undocumented in these sources. OCHA records a May 17 leaflet drop over Al Birkeh, but no copy or distribution boundary was located that establishes coverage of the home. The May 18 IDF map appeared on X at about 7:22 p.m. local time, after the approximately 3:45 a.m. strike. Nour Qandil’s brother told MADA that the family had no warning.",
         "Conduct evidence": "The case sources provide no evidence that a caregiver or armed group directed a child into danger.",
         "Evidence still needed": "Seek original notice records, precise order boundaries and the hospital intake list to test the time, delivery and scope of the warning claim."
       },
@@ -5777,6 +5777,26 @@
         {
           "label": "Original May 18 evening notice and map",
           "url": "https://gazamaps.com/displacement/99"
+        },
+        {
+          "label": "May 15 contemporaneous repost listing the affected blocks",
+          "url": "https://t.me/mohnadQ/57378"
+        },
+        {
+          "label": "UNICEF map layer of Gaza’s numbered blocks",
+          "url": "https://gis.unicef.org/server/rest/services/Map_MIL2/MapServer/19"
+        },
+        {
+          "label": "Palestinian camp reference locating Yafa Hospital in Bisharah",
+          "url": "https://mokhayyam.com/ar/article/123/424/%D8%A7%D9%84%D9%88%D8%B6%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A"
+        },
+        {
+          "label": "Yafa Hospital map location",
+          "url": "https://mapcarta.com/W41308659"
+        },
+        {
+          "label": "MADA’s May report with the family account",
+          "url": "https://www.madacenter.org/en/article/1518/"
         },
         {
           "label": "Getty catalogue reference",
