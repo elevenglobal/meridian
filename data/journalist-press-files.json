@@ -1,0 +1,2437 @@
+[
+  {
+    "name": "Mohammed Jamal Sobhi Al-Thalathini",
+    "dossier": "mohammed-jamal-sobhi-al-thalathini",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Combat Information Unit"
+    }
+  },
+  {
+    "name": "Yaqoub Anan Mohammed Al-Barsh",
+    "dossier": "yaqoub-anan-mohammed-al-barsh",
+    "outcome": "supported",
+    "aliases": [
+      "Yacoup al-Borsh"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ],
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "May 2026",
+      "claim": "Named as a member of the Northern Brigade with a military media role.",
+      "source": "https://www.timesofisrael.com/finally-naming-their-war-dead-gazan-terror-groups-admit-slain-journalists-were-fighters/"
+    },
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Military Propaganda Department, Northern Gaza Brigade"
+    }
+  },
+  {
+    "name": "Tariq Al-Sayed Ismail Abu Sukheil",
+    "dossier": "tariq-al-sayed-ismail-abu-sukheil",
+    "outcome": "supported",
+    "aliases": [
+      "Tarek El Sayed Abu Skheil"
+    ],
+    "note": "CPJ cited combat. The Amit Institute reproduced a military-wing death notice naming Abu Skheil as a group commander in an operations unit. Sources place his death at Al-Shifa in March 2024. His specific actions there remain open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "Amit Institute account of the death notice",
+        "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+      ]
+    ],
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "June 28, 2026",
+      "claim": "Named as a group commander in the Gaza Brigade’s operations training department.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    },
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Trainer and Squad Commander in the Gaza Brigade"
+    }
+  },
+  {
+    "name": "Mohammed Manhal Ahmed Abu Armana",
+    "dossier": "mohammed-manhal-ahmed-abu-armana",
+    "outcome": "supported",
+    "aliases": [
+      "Mohamed Manhal Abu Armanah"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Commander in the Military Propaganda Department, Rafah Brigade"
+    }
+  },
+  {
+    "name": "Mohammed Mahmoud Abdel Aziz Abu Sharia",
+    "dossier": "mohammed-mahmoud-abdel-aziz-abu-sharia",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Sniper Operative in the Gaza Brigade"
+    }
+  },
+  {
+    "name": "Abdel Aziz Mohammed Ibrahim Al-Hajjar",
+    "dossier": "abdel-aziz-mohammed-ibrahim-al-hajjar",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Operative and Deputy Branch Commander in the Northern Gaza Brigade"
+    }
+  },
+  {
+    "name": "Mohammed Sami Abdullah Jarghoun",
+    "dossier": "mohammed-sami-abdullah-jarghoun",
+    "outcome": "supported",
+    "aliases": [
+      "Mohammad Jarghoun"
+    ],
+    "note": "CPJ removed Jarghoun for engagement in combat, and Reporters Without Borders separately removed him after reinvestigating. A Hamas military-wing memorial identifies him as a fighter. The Palestinian Journalists Syndicate says he was covering events in Rafah when killed on October 7, 2023. The public sources reviewed leave his specific actions during the fatal incident open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "RSF reinvestigation",
+        "https://rsf.org/en/israelpalestine-war-41-journalists-more-one-day-killed-first-month-israel-palestine-war"
+      ],
+      [
+        "Palestinian Journalists Syndicate case list",
+        "https://www.pjs.ps/file/attachs/1119.pdf"
+      ],
+      [
+        "Memorial compiled by CAMERA",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ]
+    ],
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "June 22, 2026",
+      "claim": "Named as a member of the Rafah Brigade’s Abu Harb Battalion.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    },
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Support Platoon, Rafah Brigade"
+    }
+  },
+  {
+    "name": "Hassan Majdi Ibrahim Abu Warda",
+    "dossier": "hassan-majdi-ibrahim-abu-warda",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Sniper Operative in the Northern Gaza Brigade"
+    }
+  },
+  {
+    "name": "Amro Nahid Abdel Rahman Abu Odeh",
+    "dossier": "amro-nahid-abdel-rahman-abu-odeh",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Military Wing's Photography Unit"
+    }
+  },
+  {
+    "name": "Asem Adli Ahmed Al-Barsh",
+    "dossier": "asem-adli-ahmed-al-barsh",
+    "outcome": "supported",
+    "aliases": [
+      "Assem Al-Barsh"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ],
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "August 2026",
+      "claim": "Named as a fighter in the al-Qassam Brigades.",
+      "source": "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+    },
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Aref Ibrahim Abu Samra",
+    "dossier": "mohammed-aref-ibrahim-abu-samra",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Operative in the Military Propaganda Department, Northern Gaza Brigade"
+    }
+  },
+  {
+    "name": "Muhammad Abd al-Aziz Muhammad Nagar",
+    "dossier": "muhammad-abd-al-aziz-muhammad-nagar",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Ayman Mohammed Samih Ruwaished",
+    "dossier": "ayman-mohammed-samih-ruwaished",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Aerial Department, Northern Gaza Brigade"
+    }
+  },
+  {
+    "name": "Yasser Sobhi Hassan Abu Namous",
+    "dossier": "yasser-sobhi-hassan-abu-namous",
+    "outcome": "supported",
+    "aliases": [
+      "Yasser Abu Namous"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Training and Instruction Section, Palestine Military Academy Department"
+    }
+  },
+  {
+    "name": "Abdullah Iyad Al-Abd Breis",
+    "dossier": "abdullah-iyad-al-abd-breis",
+    "outcome": "supported",
+    "aliases": [
+      "Abdallah Iyad Breis"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ],
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "June 2026",
+      "claim": "Named as a military media operative in the Khan Yunis Brigade.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    },
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Military Propaganda Department, Khan Yunis Brigade"
+    }
+  },
+  {
+    "name": "Mohammed Mohammed Khaled Al-Shorbaji",
+    "dossier": "mohammed-mohammed-khaled-al-shorbaji",
+    "outcome": "acknowledged",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Propaganda Department, Khan Yunis Brigade"
+    },
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "May 2, 2026",
+      "claim": "Named as a military media operative in the Khan Yunis Brigade.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    },
+    "note": "The death notice identifies the unit and assignment. The public evidence reviewed leaves the duration and nature of the duties open."
+  },
+  {
+    "name": "Hudhaifa Taysir Ayesh Al-Najjar",
+    "dossier": "hudhaifa-taysir-ayesh-al-najjar",
+    "outcome": "unresolved",
+    "note": "A Palestinian Journalists Syndicate record dates his death to an October 28, 2023 strike on a home. A visual lead collected by CAMERA places him in military clothing, but the recording date and its connection to the fatal incident remain open.",
+    "sources": [
+      [
+        "Palestinian Journalists Syndicate incident record",
+        "https://www.pjs.ps/file/attachs/535.pdf"
+      ],
+      [
+        "CAMERA visual lead",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Commander of the Combat and Administrative Support Company, Khan Yunis Brigade"
+    }
+  },
+  {
+    "name": "Zakaria Fathi Musleh Abu Ghali",
+    "dossier": "zakaria-fathi-musleh-abu-ghali",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Section Commander in the Military Propaganda Unit"
+    }
+  },
+  {
+    "name": "Mohammed Fayez Abd al-Hassani",
+    "dossier": "mohammed-fayez-abd-al-hassani",
+    "outcome": "acknowledged",
+    "aliases": [
+      "Mohammad Fayez Al Hassani"
+    ],
+    "note": "IFJ and the Palestinian Journalists Syndicate record a fatal airstrike on his home on October 26, 2023. The armed-wing death notice supports a claimed command role. Independent evidence dating his specific duties through the strike remains open.",
+    "sources": [
+      [
+        "Notice and image references",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ],
+      [
+        "IFJ incident record",
+        "https://www.ifj.org/media-centre/news/detail/article/mohammad-fayez-al-hassani"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Section Commander in the Operations Unit"
+    },
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "February 2026",
+      "claim": "Named as a commander in the Jerusalem Brigades.",
+      "source": "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+    }
+  },
+  {
+    "name": "Mohammed Fayez Youssef Abu Matar",
+    "dossier": "mohammed-fayez-youssef-abu-matar",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Intelligence Section, Rafah Brigade"
+    }
+  },
+  {
+    "name": "Hassan Abdel Fattah Mohammed Aslih",
+    "dossier": "hassan-abdel-fattah-mohammed-aslih",
+    "outcome": "unresolved",
+    "aliases": [
+      "Hassan Aslih"
+    ],
+    "note": "The IDF released what it describes as a Hamas personnel record listing a military media assignment. A review of the translated 2019 entry found it listed media work under support services and recorded an unsigned admission. The earlier record gives a concrete affiliation lead. It leaves a continuing combat assignment through the May 2025 hospital strike unverified.",
+    "sources": [
+      [
+        "IDF account of personnel record",
+        "https://www.idf.il/en/mini-sites/idf-press-releases-israel-at-war/may-25-pr/exclusive-intelligence-uncovered/"
+      ],
+      [
+        "Document comparison",
+        "https://www.972mag.com/israeli-army-gaza-journalists-terrorists-debunked/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Southern Khan Yunis Battalion, Khan Yunis Brigade",
+      "record": true,
+      "link": "https://www.idf.il/media/55ga155m/hassan-aslih-english.pdf"
+    }
+  },
+  {
+    "name": "Mustafa Kamal Abdel Qader Bekir",
+    "dossier": "mustafa-kamal-abdel-qader-bekir",
+    "outcome": "supported",
+    "aliases": [
+      "Mostafa Bakeer"
+    ],
+    "note": "CPJ cited combat. CAMERA links a Hamas military-wing death notice and images it says show military activity. Their recording date and his conduct when killed remain unverified.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "Memorial and related sources compiled by CAMERA",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ]
+    ],
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "April 14, 2026",
+      "claim": "Named as a field commander and military media operative in the Rafah Brigade’s artillery battalion.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    },
+    "idfEvidence": {
+      "role": "Hamas · Department Commander in the Training Unit, Artillery Battalion"
+    }
+  },
+  {
+    "name": "Arafat Abdullah Mahmoud Abu Zaid",
+    "dossier": "arafat-abdullah-mahmoud-abu-zaid",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Department Commander in the Intelligence Unit"
+    }
+  },
+  {
+    "name": "Asaad Abdel Nasser Asaad Shamlakh",
+    "dossier": "asaad-abdel-nasser-asaad-shamlakh",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Field Operative in the Gaza Brigade"
+    }
+  },
+  {
+    "name": "Mishaal Ayman Nazmi Shahwan",
+    "dossier": "mishaal-ayman-nazmi-shahwan",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Field Operative in the Khan Yunis Brigade"
+    }
+  },
+  {
+    "name": "Salem Hosni Salem Abu Toyour",
+    "dossier": "salem-hosni-salem-abu-toyour",
+    "outcome": "supported",
+    "aliases": [
+      "Salem Abu Toyour"
+    ],
+    "note": "Palestinian Islamic Jihad’s military wing described Abu Toyour as a combat-information unit commander. His employer said he was its finance manager and died at home in April 2024. His specific duties and his role at death remain open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "Amit Institute account of the two roles",
+        "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+      ]
+    ],
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "March 2026",
+      "claim": "Named as a commander in the Central Gaza Brigade’s military media unit.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    },
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Deputy Brigade Propaganda Officer in the Central Camps Brigade"
+    }
+  },
+  {
+    "name": "Bilal Maher Saeed Al-Hatoum",
+    "dossier": "bilal-maher-saeed-al-hatoum",
+    "outcome": "acknowledged",
+    "idfEvidence": {
+      "role": "Hamas · Platoon Commander in the Northern Gaza Brigade"
+    },
+    "note": "The IDF labels him a platoon commander. The Hamas military wing’s death notice, reported by the Amit Institute, named him as a company commander in the same brigade. A separate case record confirms his death in the May 23, 2025 Al-Saftawi strike. These provide strong evidence of a command role. Public records still leave the date range of his command and his role in that incident open.",
+    "sources": [
+      [
+        "Amit Institute account of military-wing notice",
+        "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+      ],
+      [
+        "Riwaq incident record",
+        "https://riwaqpress.org/en/martyr/bilal-al-hatoum/"
+      ]
+    ],
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "May 2026",
+      "claim": "Named as a company commander in the Northern Brigade.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    }
+  },
+  {
+    "name": "Mohammed Nabil Ibrahim Suleiman Al-Zaq",
+    "dossier": "mohammed-nabil-ibrahim-suleiman-al-zaq",
+    "outcome": "supported",
+    "aliases": [
+      "Mohamed Nabil Al-Zaq"
+    ],
+    "note": "CPJ cited combat. Palestinian Islamic Jihad identified Al-Zaq as a commander. CAMERA links a video it says shows him armed and addressing members of the group. Its recording date and his duties through the date of the fatal attack remain open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "Memorial and related sources compiled by CAMERA",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ]
+    ],
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "March 2026",
+      "claim": "Named as a commander in the Jerusalem Brigades.",
+      "source": "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+    },
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Guard and Department Commander in the Gaza Brigade"
+    }
+  },
+  {
+    "name": "Mohammed Youssef Ahmed Al-Sakani",
+    "dossier": "mohammed-youssef-ahmed-al-sakani",
+    "outcome": "supported",
+    "aliases": [
+      "Mohammed Al-Sakani"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ],
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "June 2026",
+      "claim": "Named as a fighter in the Jerusalem Brigades.",
+      "source": "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+    },
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Deputy Branch Commander in the Gaza Brigade"
+    }
+  },
+  {
+    "name": "Hael Deeb Shaaban Al-Najjar",
+    "dossier": "hael-deeb-shaaban-al-najjar",
+    "outcome": "acknowledged",
+    "aliases": [
+      "Hael Al-Najjar"
+    ],
+    "note": "IFJ recorded that a strike hit a house in Jabalia on May 15, 2024. The Hamas military wing's later memorial calls him a field commander, while the IDF describes an engineering role. The public sources reviewed leave when he performed either combat duty open.",
+    "sources": [
+      [
+        "Notice and image references",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ],
+      [
+        "IFJ incident record",
+        "https://www.ifj.org/media-centre/news/detail/article/hael-al-najjar"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Engineering Company, Northern Gaza Brigade"
+    },
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "July 2026",
+      "claim": "Named as a field commander in the al-Qassam Brigades.",
+      "source": "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+    }
+  },
+  {
+    "name": "Mohammed Mohammed Nasr Kamal Abu Hweidi",
+    "dossier": "mohammed-mohammed-nasr-kamal-abu-hweidi",
+    "outcome": "supported",
+    "aliases": [
+      "Mohamed Naser Abu Huwaidi"
+    ],
+    "note": "Palestinian Islamic Jihad’s military wing named him as a combat-information unit commander. CPJ cited combat. The public record leaves his specific duties and whether they continued through his death unverified.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "Amit Institute account of the military-wing notice",
+        "https://www.terrorism-info.org.il/en/spotlight-on-terrorism-march-2026/"
+      ]
+    ],
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "March 2026",
+      "claim": "Named as a member of the military media unit.",
+      "source": "https://www.timesofisrael.com/finally-naming-their-war-dead-gazan-terror-groups-admit-slain-journalists-were-fighters/"
+    },
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Section Commander in the Combat Information Unit"
+    }
+  },
+  {
+    "name": "Jamal Aref Salem Al-Faqawi",
+    "dossier": "jamal-aref-salem-al-faqawi",
+    "outcome": "acknowledged",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Branch Commander in the Support and Supply Unit"
+    },
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "June 9, 2026",
+      "claim": "Named as a deputy company commander in the Khan Yunis Brigade’s support and supply unit.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    },
+    "note": "The death notice identifies the unit and assignment. The public evidence reviewed leaves the duration and nature of the duties open."
+  },
+  {
+    "name": "Hossam Omar Mahmoud Ammar",
+    "dossier": "hossam-omar-mahmoud-ammar",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Engineering Operative in the 1st Combat Platoon, Khan Yunis Brigade"
+    }
+  },
+  {
+    "name": "Ali Fadl Khaled Ashour",
+    "dossier": "ali-fadl-khaled-ashour",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Platoon Commander in the Military Discipline Section, Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Nidal Naim Nimr Abu Amsha",
+    "dossier": "nidal-naim-nimr-abu-amsha",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Beit Hanoun Battalion, Northern Gaza Brigade"
+    }
+  },
+  {
+    "name": "Alaa Al-Din Fawzi Juma Barhoum",
+    "dossier": "alaa-al-din-fawzi-juma-barhoum",
+    "outcome": "acknowledged",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    },
+    "note": "The Hamas military wing named him as a fighter. MADA documented his death in the November 27, 2024 strike at Al-Tabi’in School, where it said his family had sought refuge. The IDF identified another person as its target. The death notice supports a military connection. The public accounts leave Barhoum’s combat role at the time of the strike open.",
+    "sources": [
+      [
+        "Amit Institute account of military-wing notice",
+        "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+      ],
+      [
+        "MADA case record",
+        "https://www.madacenter.org/print.php?id=15b1b1y1421745Y15b1b1"
+      ]
+    ],
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "April 2026",
+      "claim": "Named as a fighter in the Gaza City Brigade.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    }
+  },
+  {
+    "name": "Mohammed Al-Sayed Ismail Abu Sukheil",
+    "dossier": "mohammed-al-sayed-ismail-abu-sukheil",
+    "outcome": "supported",
+    "aliases": [
+      "Mohamed El Sayed Abu Skheil"
+    ],
+    "note": "CPJ cited combat. A Palestinian Islamic Jihad memorial called him a commander. CAMERA cites friends’ posts describing a combat death. A Palestinian case record says Israeli forces shot him at Al-Shifa in March 2024. The available accounts tie him to Al-Shifa and support a military role. His specific actions during the fatal encounter remain unverified.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "Memorial and related sources compiled by CAMERA",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ],
+      [
+        "Palestinian death record",
+        "https://pal48.ps/ar/martyrs/32016/محمد-السيد-اسماعيل-ابو-سخيل"
+      ]
+    ],
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "May 6, 2026",
+      "claim": "Named as a company commander in the Gaza Brigade’s financial administration unit.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    },
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Branch Commander in the Gaza Brigade"
+    }
+  },
+  {
+    "name": "Wael Rajab Makin Abu Fanuna",
+    "dossier": "wael-rajab-makin-abu-fanuna",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · First Deputy Unit Commander in the Combat Information Unit"
+    }
+  },
+  {
+    "name": "Mohammed Bassam Ahmed Al-Jamal",
+    "dossier": "mohammed-bassam-ahmed-al-jamal",
+    "outcome": "supported",
+    "aliases": [
+      "Mohammed Bassam Al Jamal"
+    ],
+    "note": "CPJ cited combat. A Hamas military-wing obituary called him a field commander. CAMERA links images it identifies as showing military activity. The public records leave when he performed that role and whether he still held it at death open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "Memorial and related sources compiled by CAMERA",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ],
+      [
+        "CPJ case record",
+        "https://cpj.org/data/people/mohammed-al-jamal/"
+      ]
+    ],
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "March 15, 2026",
+      "claim": "Named as a field commander in the Rafah Brigade’s military media unit.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    },
+    "idfEvidence": {
+      "role": "Hamas · Commander of the Military Propaganda Department, Rafah Brigade"
+    }
+  },
+  {
+    "name": "Salama Juma Muslim Al-Hashash",
+    "dossier": "salama-juma-muslim-al-hashash",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Information operative in the Military Propaganda Department, Rafah Brigade"
+    }
+  },
+  {
+    "name": "Ahmed Manour Abdel Hadi Helou",
+    "dossier": "ahmed-manour-abdel-hadi-helou",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Engineering Operative and Deputy Squad Commander in the Khan Yunis Brigade"
+    }
+  },
+  {
+    "name": "Hossam Manal Saadi Al-Dabbaka",
+    "dossier": "hossam-manal-saadi-al-dabbaka",
+    "outcome": "supported",
+    "aliases": [
+      "Hussam al-Dabbaka"
+    ],
+    "note": "Palestinian Islamic Jihad’s military wing listed him as a combat-information cell commander. CPJ’s earlier account, drawing on interviews, places the fatal August 22, 2024 strike at his family’s home. The public record leaves the unit’s specific duties and his role at death open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "CPJ case record and interviews",
+        "https://cpj.org/data/people/hussam-al-dabbaka/"
+      ],
+      [
+        "Published review of the military-wing list",
+        "https://www.terrorism-info.org.il/app/uploads/2026/06/E_091_26.pdf"
+      ]
+    ],
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "May 2026",
+      "claim": "Named as a cell commander in the Central Brigade’s combat information unit.",
+      "source": "https://www.terrorism-info.org.il/app/uploads/2026/06/E_091_26.pdf"
+    },
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Branch Commander in the Central Camps Brigade"
+    }
+  },
+  {
+    "name": "Abdel Wahab Awni Hamed Abu Aoun",
+    "dossier": "abdel-wahab-awni-hamed-abu-aoun",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Propaganda Department, Central Camps Brigade"
+    }
+  },
+  {
+    "name": "Alaa Al-Din Atef Nimer Nimer",
+    "dossier": "alaa-al-din-atef-nimer-nimer",
+    "outcome": "acknowledged",
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Reserve Company, Gaza Brigade",
+      "record": true
+    },
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "April 4, 2026",
+      "claim": "Named as a squad commander in the Gaza Brigade.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    },
+    "note": "The death notice identifies the unit and assignment. The public evidence reviewed leaves the duration and nature of the duties open."
+  },
+  {
+    "name": "Amin Fathi Ahmed Hamdan",
+    "dossier": "amin-fathi-ahmed-hamdan",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Commander of the Military Propaganda Department, Gaza Brigade"
+    }
+  },
+  {
+    "name": "Hossam Saleh Ahmed Al-Adlouni",
+    "dossier": "hossam-saleh-ahmed-al-adlouni",
+    "outcome": "acknowledged",
+    "idfEvidence": {
+      "role": "Hamas · Department Commander in the Combat Information Company, Khan Yunis Brigade"
+    },
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "June 2, 2026",
+      "claim": "Named as a field commander in the Khan Yunis Brigade’s military media department.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    }
+  },
+  {
+    "name": "Sami Mousa Abdel Karim Dawoud",
+    "dossier": "sami-mousa-abdel-karim-dawoud",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Department Commander in the Intelligence Unit"
+    }
+  },
+  {
+    "name": "Ahmed Abdel Hai Abdullah Abu Mahadi",
+    "dossier": "ahmed-abdel-hai-abdullah-abu-mahadi",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Engineering Platoon, Northern Gaza Brigade"
+    }
+  },
+  {
+    "name": "Mohammed Moein Mahmoud Ayyash",
+    "dossier": "mohammed-moein-mahmoud-ayyash",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Military Propaganda Department, Central Camps Brigade"
+    }
+  },
+  {
+    "name": "Abdullah Salem Said Darwish",
+    "dossier": "abdullah-salem-said-darwish",
+    "outcome": "supported",
+    "aliases": [
+      "Abdullah Darwish"
+    ],
+    "note": "CPJ cited combat. A Hamas military-wing memorial and a social media account describe military involvement, including an account placing him at Be’eri on October 7. He died in a later strike in Gaza. The public records reviewed leave his status on the fatal date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "Memorial and related sources compiled by CAMERA",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ],
+      [
+        "IFJ death records",
+        "https://www.ifj.org/war-in-gaza"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Department Commander in the Reserve Company, Central Camps Brigade"
+    }
+  },
+  {
+    "name": "Mohammed Adel Ismail Abu Sukheil",
+    "dossier": "mohammed-adel-ismail-abu-sukheil",
+    "outcome": "supported",
+    "aliases": [
+      "Mohamed Adel Abu Skheil"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ],
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "June 20, 2026",
+      "claim": "Named as a group commander in the Gaza Brigade’s operations unit.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    },
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Operations Officer and Squad Commander in the Gaza Brigade"
+    }
+  },
+  {
+    "name": "Maysara Ahmed Salah Salah",
+    "dossier": "maysara-ahmed-salah-salah",
+    "outcome": "supported",
+    "aliases": [
+      "Maisara Ahmed Salah"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ],
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "May 2026",
+      "claim": "Named as a squad commander in a Northern Brigade battalion and a military media operative.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    },
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Propaganda Department, Northern Gaza Brigade"
+    }
+  },
+  {
+    "name": "Ibrahim Jamal Ibrahim Sheikh Ali",
+    "dossier": "ibrahim-jamal-ibrahim-sheikh-ali",
+    "outcome": "acknowledged",
+    "aliases": [
+      "Ibrahim Sheikh Ali"
+    ],
+    "note": "CPJ interviewed three people familiar with him who said he had left armed activity after he was injured in 2014. The IDF alleged an operational role and Palestinian Islamic Jihad later issued a unit death notice. The accounts conflict on whether his role continued through the December 26, 2024 strike on a broadcasting van.",
+    "sources": [
+      [
+        "CPJ case record and interviews",
+        "https://cpj.org/data/people/ibrahim-sheikh-ali/"
+      ],
+      [
+        "Amit Institute account of military-wing notice",
+        "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Branch Commander in the Operations Unit",
+      "record": true
+    },
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "May 2026",
+      "claim": "Named as a fighter in the Jerusalem Brigades.",
+      "source": "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+    }
+  },
+  {
+    "name": "Said Amin Said Abu Hassanein",
+    "dossier": "said-amin-said-abu-hassanein",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mahmoud Issa Mohammed Abu Sharbi",
+    "dossier": "mahmoud-issa-mohammed-abu-sharbi",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Squad Commander Intelligence Operative in the Gaza Brigade"
+    }
+  },
+  {
+    "name": "Hilmi Mahmoud Hilmi Al-Faqawi",
+    "dossier": "hilmi-mahmoud-hilmi-al-faqawi",
+    "outcome": "supported",
+    "aliases": [
+      "Hilmi al-Faqaawi"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ],
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "June 9, 2026",
+      "claim": "Named as a deputy company commander in the Khan Yunis Brigade’s military media unit.",
+      "source": "https://www.terrorism-info.org.il/en/the-disclosure-of-the-names-of-fallen-military-operatives-by-hamas-and-the-palestinian-islamic-jihad-confirms-the-amit-institutes-research-findings-on-the-double-roles-of-journalists-in-the-gaza/"
+    }
+  },
+  {
+    "name": "Ahmed Mohammed Ismail Abu Sukheil",
+    "dossier": "ahmed-mohammed-ismail-abu-sukheil",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Sniper Operative in the Gaza Brigade"
+    }
+  },
+  {
+    "name": "Mohammed Amin Mahmoud Abu Farhana",
+    "dossier": "mohammed-amin-mahmoud-abu-farhana",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Operations Section, Khan Yunis Brigade"
+    }
+  },
+  {
+    "name": "Khaled Walid Mahmoud Abu Zar",
+    "dossier": "khaled-walid-mahmoud-abu-zar",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Military Propaganda Department, Northern Gaza Brigade"
+    }
+  },
+  {
+    "name": "Rizq Bassem Rizq Abu Shakyan",
+    "dossier": "rizq-bassem-rizq-abu-shakyan",
+    "outcome": "supported",
+    "aliases": [
+      "Rizq Abu Shakian"
+    ],
+    "note": "CPJ cited combat. CAMERA cites a recorded will that shows Abu Shakyan armed in al-Qassam uniform. The public record reviewed leaves the recording date and whether that role continued when he died open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "Memorial and related sources compiled by CAMERA",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Military Propaganda Department"
+    }
+  },
+  {
+    "name": "Hassan Abdel Fattah Farajallah",
+    "dossier": "hassan-abdel-fattah-farajallah",
+    "outcome": "supported",
+    "aliases": [
+      "Hassan Farajallah"
+    ],
+    "note": "CPJ cited combat. A Palestinian Islamic Jihad memorial called him a commander. A separate case record describes a fatal injury in Jabalia and subsequent treatment. His specific duties and whether he still held a combat role remain open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "Jabalia death record",
+        "https://gigaza.org/en/martyrs/hassan-abdel-fattah-farajallah/"
+      ],
+      [
+        "Military-wing memorial reference",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ],
+      [
+        "CPJ case record",
+        "https://cpj.org/data/people/hassan-farajallah/"
+      ]
+    ],
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "March 2026",
+      "claim": "Named as a commander in the Jerusalem Brigades.",
+      "source": "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+    },
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Deputy Section Commander in the Northern Gaza Brigade"
+    }
+  },
+  {
+    "name": "Bahaa Rouhi Mahmoud Okasha",
+    "dossier": "bahaa-rouhi-mahmoud-okasha",
+    "outcome": "acknowledged",
+    "aliases": [
+      "Baha Akasha"
+    ],
+    "note": "A Palestinian incident record identifies him as killed at his family's home on May 11, 2024. CAMERA cites a later armed-wing video, and the IDF alleges a sniper command. The public records leave the alleged command duties and their timing unverified.",
+    "sources": [
+      [
+        "Notice and image references",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ],
+      [
+        "Palestinian incident record",
+        "https://gigaza.org/en/martyrs/bahaa-rouhi-mahmoud-okasha/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Sniper Platoon, Northern Gaza Brigade"
+    },
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "September 2026",
+      "claim": "Identified as a fighter in an armed-wing memorial video.",
+      "source": "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+    }
+  },
+  {
+    "name": "Mohammed Ruslan Rashad Shanyoura",
+    "dossier": "mohammed-ruslan-rashad-shanyoura",
+    "outcome": "acknowledged",
+    "aliases": [
+      "Mohammad Raslan Shenyora"
+    ],
+    "note": "A Palestinian incident record says he died from injuries sustained in an earlier strike on his home in Tal al-Hawa. The IDF published a document excerpt concerning a military propaganda role. An al-Qassam memorial and uniformed images add an affiliation lead. Whether he had an operational combat function at the time remains open.",
+    "sources": [
+      [
+        "Notice and image references",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ],
+      [
+        "Palestinian incident record",
+        "https://pal48.ps/ar/martyrs/31901/محمد-رسلان-رشاد-شنيوره"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Propaganda Department, Gaza Brigade",
+      "record": true
+    },
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "August 2026",
+      "claim": "Named as a fighter in the al-Qassam Brigades.",
+      "source": "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+    }
+  },
+  {
+    "name": "Mahdi Hassan Mohammed Mamlouk",
+    "dossier": "mahdi-hassan-mohammed-mamlouk",
+    "outcome": "supported",
+    "aliases": [
+      "Mahdi al-Mamluk"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ],
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "February 2026",
+      "claim": "Named as a commander in the Jerusalem Brigades.",
+      "source": "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+    }
+  },
+  {
+    "name": "Ahmed Maher Ahmed Khair Al-Din",
+    "dossier": "ahmed-maher-ahmed-khair-al-din",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Branch Commander and Sector Training Officer in the Gaza Brigade"
+    }
+  },
+  {
+    "name": "Ahmed Youssef Shahada Abu Sharia",
+    "dossier": "ahmed-youssef-shahada-abu-sharia",
+    "outcome": "supported",
+    "aliases": [
+      "Ahmed Abu Sharia"
+    ],
+    "note": "The IDF and CPJ both identify his work with Tasnim. An Arabic death record matches his full name and the November 19, 2024 incident in Sabra. CPJ cited combat. The IDF alleges participation on October 7, 2023. Public evidence of combat duties continuing through November 2024 remains open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ],
+      [
+        "CPJ case record",
+        "https://cpj.org/data/people/ahmed-abu-sharia/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Lords of the Desert · Military Operative in the Terrorist Organization"
+    }
+  },
+  {
+    "name": "Ahmed Salama Hashem Abu Aisha",
+    "dossier": "ahmed-salama-hashem-abu-aisha",
+    "outcome": "supported",
+    "aliases": [
+      "Ahmed Abu Eisha"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ],
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "June 1, 2026",
+      "claim": "Named as a commander and operative in the Central Brigade’s information unit when killed.",
+      "source": "https://www.timesofisrael.com/finally-naming-their-war-dead-gazan-terror-groups-admit-slain-journalists-were-fighters/"
+    },
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Branch Commander in the Military Intelligence Unit"
+    }
+  },
+  {
+    "name": "Khamis Samir Khamis Salem Deeb",
+    "dossier": "khamis-samir-khamis-salem-deeb",
+    "outcome": "acknowledged",
+    "aliases": [
+      "Khamis Salem Deab"
+    ],
+    "note": "The Palestinian Journalists Syndicate recorded a November 2023 strike on his home. A Palestinian Islamic Jihad memorial identified him as a fighter. A record tying specific combat duties to the date he was killed remains outstanding.",
+    "sources": [
+      [
+        "Notice and image references",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ],
+      [
+        "Palestinian Journalists Syndicate case list",
+        "https://www.pjs.ps/file/attachs/535.pdf"
+      ],
+      [
+        "Career and family account",
+        "https://riwaqpress.org/en/story-of-khamis-deeb/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Combat Operative in the Gaza Brigade"
+    },
+    "notice": {
+      "issuer": "Palestinian Islamic Jihad military wing",
+      "date": "July 2026",
+      "claim": "Named as a fighter in the Jerusalem Brigades.",
+      "source": "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+    }
+  },
+  {
+    "name": "Mustafa Khader Abd Bahr",
+    "dossier": "mustafa-khader-abd-bahr",
+    "outcome": "supported",
+    "aliases": [
+      "Mustafa Bahr"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Nasser Radwan Battalion, Gaza Brigade"
+    }
+  },
+  {
+    "name": "Ahmed Mousa Saleh Al-Zanati",
+    "dossier": "ahmed-mousa-saleh-al-zanati",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Military Propaganda Corps"
+    }
+  },
+  {
+    "name": "Aed Ismail Ismail Al-Najjar",
+    "dossier": "aed-ismail-ismail-al-najjar",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Guard in the Technological Security Department, Production Headquarters"
+    }
+  },
+  {
+    "name": "Mohammed Saleh Mohammed Bardawil",
+    "dossier": "mohammed-saleh-mohammed-bardawil",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Ahmed Samir Mohammed Washah",
+    "dossier": "ahmed-samir-mohammed-washah",
+    "outcome": "unresolved",
+    "note": "The IDF attributed the June 20, 2026 strike to an alleged Hamas sniper role and published a recovered-record excerpt. Al Jazeera confirmed that he worked for its channel, and contemporaneous reporting confirmed his death. The public materials reviewed leave the current sniper assignment unverified.",
+    "sources": [
+      [
+        "Strike report and IDF allegation",
+        "https://www.timesofisrael.com/liveblog_entry/idf-says-al-jazeera-photographer-killed-in-gaza-strike-was-hamas-sniper-moonlighted-as-journalist/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing",
+      "record": true
+    }
+  },
+  {
+    "name": "Mohammed Samir Mohammed Washah",
+    "dossier": "mohammed-samir-mohammed-washah",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Rushdi Yahya Rushdi Al-Sarraj",
+    "dossier": "rushdi-yahya-rushdi-al-sarraj",
+    "outcome": "unresolved",
+    "aliases": [
+      "Roshdi Al Sarraj"
+    ],
+    "note": "The dossier alleges observation duties and deputy squad command. ABC examined the released excerpt and said it lacked visible headers or context explaining the list. ABC reported that the IDF did not provide the full document it requested. The excerpt leaves its purpose, date and the claimed operational duties open.",
+    "sources": [
+      [
+        "ABC document review and IDF response",
+        "https://www.abc.net.au/news/2026-11-21/idf-gives-abc-no-evidence-palestinian-journalist-was-hamas/107407710"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Observer and Deputy Squad Commander",
+      "record": true
+    }
+  },
+  {
+    "name": "Mohammed Saeed Abdul Rahman Jasser",
+    "dossier": "mohammed-saeed-abdul-rahman-jasser",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Sniper Platoon, Central Jabalia Battalion, Northern Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Abdul Rahim Ashraf Abdul Rahim Abu Mahadi",
+    "dossier": "abdul-rahim-ashraf-abdul-rahim-abu-mahadi",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Propaganda Department, Northern Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Mutaz Mohammed Rabah Rajab",
+    "dossier": "mutaz-mohammed-rabah-rajab",
+    "outcome": "unresolved",
+    "note": "IFJ records that Rajab was killed on May 28, 2025. A comparison of the IDF headline with its released excerpt found the record described a military media role. The published excerpt and death record leave his specific duties at the time open.",
+    "sources": [
+      [
+        "IFJ death record",
+        "https://www.ifj.org/war-in-gaza"
+      ],
+      [
+        "Published document comparison",
+        "https://www.972mag.com/israeli-army-gaza-journalists-terrorists-debunked/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Deputy Branch Commander in the Tuffah and Daraj Sector, Gaza Brigade",
+      "record": true,
+      "link": "https://www.idf.il/media/mztcctsj/%D7%9E%D7%A2%D7%AA%D7%96-%D7%9E%D7%97%D7%9E%D7%93-%D7%A8%D7%91%D7%90%D7%97-%D7%A8%D7%92%D7%91-1.pdf"
+    }
+  },
+  {
+    "name": "Haider Ibrahim Sakhri Al-Masdar",
+    "dossier": "haider-ibrahim-sakhri-al-masdar",
+    "outcome": "unresolved",
+    "note": "The IDF dossier describes him generally as a military operative. Its released excerpt is described in a published review as listing an intelligence rank. The public material reviewed leaves the source date and his active operational duties unclear.",
+    "sources": [
+      [
+        "Published document comparison",
+        "https://www.972mag.com/israeli-army-gaza-journalists-terrorists-debunked/"
+      ],
+      [
+        "Amit Institute case entry",
+        "https://www.terrorism-info.org.il/app/uploads/2025/12/172_25_E.pdf"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing",
+      "record": true,
+      "link": "https://www.idf.il/media/y2opfznh/%D7%97%D7%99%D7%93%D7%A8-%D7%90%D7%91%D7%A8%D7%94%D7%99%D7%9D-%D7%A1%D7%97%D7%A8%D7%99-%D7%90%D7%9C%D7%9E%D7%A6%D7%93%D7%A8.pdf"
+    }
+  },
+  {
+    "name": "Mohammed Rouhi Mustafa Al-Tanani",
+    "dossier": "mohammed-rouhi-mustafa-al-tanani",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "record": true,
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Jamil Mohammed Abu Al-Jalil",
+    "dossier": "mohammed-jamil-mohammed-abu-al-jalil",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Communications Operative, Sheikh Radwan Sector, Gaza Brigade",
+      "record": true,
+      "link": "https://www.idf.il/media/sklmi2nl/mohammed-jamil-mohammed-abu-al-jalil-1.pdf"
+    }
+  },
+  {
+    "name": "Mohammed Jabr Dhab’an Al-Qrinawi",
+    "dossier": "mohammed-jabr-dhab-an-al-qrinawi",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Commander in the Research Unit, Psychological Warfare Section",
+      "record": true,
+      "link": "https://www.idf.il/media/q0rl2rs0/mohammed-jabr-dhab-an-al-qrinawi.pdf"
+    }
+  },
+  {
+    "name": "Hamada Mohammed Walid Sobhi Al-Yaziji",
+    "dossier": "hamada-mohammed-walid-sobhi-al-yaziji",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Deputy Propaganda Branch Commander in the Sheikh Radwan Sector, Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Yasser Mamdouh Youssef Al-Fadi",
+    "dossier": "yasser-mamdouh-youssef-al-fadi",
+    "outcome": "unresolved",
+    "note": "The IDF dossier names a branch commander. A review of the posted excerpt places him in military media and found no visible date. The difference in roles and the missing date prevent a finding about his status when killed.",
+    "sources": [
+      [
+        "Published document comparison",
+        "https://www.972mag.com/israeli-army-gaza-journalists-terrorists-debunked/"
+      ],
+      [
+        "IFJ death record",
+        "https://www.ifj.org/war-in-gaza"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Branch Commander in the 6th Sector, Khan Yunis Brigade",
+      "record": true,
+      "link": "https://www.idf.il/media/nqvjooss/yasser-mamdouh-youssef-al-fadi-4.pdf"
+    }
+  },
+  {
+    "name": "Hudhaifa Samir Fahmi Lulu",
+    "dossier": "hudhaifa-samir-fahmi-lulu",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Military Wing",
+      "record": true
+    }
+  },
+  {
+    "name": "Mohammed Riyad Abdullah Nofal",
+    "dossier": "mohammed-riyad-abdullah-nofal",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing",
+      "record": true
+    }
+  },
+  {
+    "name": "Said Sabri Ali Abu Nabhan",
+    "dossier": "said-sabri-ali-abu-nabhan",
+    "outcome": "unresolved",
+    "note": "The IDF names a military engineering role and links a document it says it recovered. MADA and Anadolu document his January 10, 2025 death while on assignment in Nuseirat. This evidence does not establish that he still held an operational engineering role, which could have existed alongside his work.",
+    "sources": [
+      [
+        "MADA incident report",
+        "https://www.madacenter.org/en/article/1503/"
+      ],
+      [
+        "Anadolu family interview",
+        "https://m.aa.com.tr/en/middle-east/wife-of-slain-anadolu-cameraman-in-gaza-says-israel-killed-31-of-their-relatives/3449035"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Engineering Operative in the 5th Company, Nuseirat Battalion, Central Camps Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Mohammed Bashir Hassan Talmas",
+    "dossier": "mohammed-bashir-hassan-talmas",
+    "outcome": "unresolved",
+    "note": "The IDF claims a rocket-launch assignment and publishes an excerpt. Press and incident records date his death to January 14, 2025, after a strike. The public excerpt and incident records leave the role's timing and continuity open.",
+    "sources": [
+      [
+        "Riwaq case record",
+        "https://riwaqpress.org/en/martyr/mohammed-al-talmas/"
+      ],
+      [
+        "IFJ death record",
+        "https://www.ifj.org/war-in-gaza"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Rocket Launch Platoon, Gaza Brigade",
+      "record": true,
+      "link": "https://www.idf.il/media/p3rb1iqh/mohammed-bashir-hassan-talmas.pdf"
+    }
+  },
+  {
+    "name": "Mohammed Alaa Mohammed Al-Sawalhi",
+    "dossier": "mohammed-alaa-mohammed-al-sawalhi",
+    "outcome": "unresolved",
+    "note": "A published comparison describes the IDF’s released excerpt as referring to military media, while the dossier describes a command position. There is no visible date tying that assignment to his death in the excerpt reviewed.",
+    "sources": [
+      [
+        "Published document comparison",
+        "https://www.972mag.com/israeli-army-gaza-journalists-terrorists-debunked/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Deputy Branch Commander in the Tuffah and Daraj Sector, Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Mahmoud Iyad Ibrahim Qassem",
+    "dossier": "mahmoud-iyad-ibrahim-qassem",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Deputy Squad Commander in the Gaza Brigade",
+      "record": true,
+      "link": "https://www.idf.il/media/beec5dhz/%D7%9E%D7%97%D7%9E%D7%93-%D7%90%D7%99%D7%90%D7%93-%D7%90%D7%91%D7%A8%D7%94%D7%99%D7%9D-%D7%A7%D7%90%D7%A1%D7%9D-1.pdf"
+    }
+  },
+  {
+    "name": "Ibrahim Mohammed Abdullah Gharbawi",
+    "dossier": "ibrahim-mohammed-abdullah-gharbawi",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Shati' Sector, Gaza Brigade",
+      "record": true,
+      "link": "https://www.idf.il/media/kcvl0pj0/copy-of-%D7%90%D7%91%D7%A8%D7%90%D7%94%D7%99%D7%9D-%D7%9E%D7%97%D7%9E%D7%93-%D7%A2%D7%91%D7%93-%D7%90%D7%9C%D7%9C%D7%94-%D7%92%D7%A8%D7%91%D7%90%D7%95%D7%99-3.pdf"
+    }
+  },
+  {
+    "name": "Mohammed Ahmed Youssef Al-Munirawi",
+    "dossier": "mohammed-ahmed-youssef-al-munirawi",
+    "outcome": "unresolved",
+    "note": "The IDF lists anti-tank and company command duties and publishes a recovered-record excerpt. IFJ records that he died in a strike in Nuseirat on October 29, 2025. The reviewed records leave whether he held the alleged command in October 2025 open.",
+    "sources": [
+      [
+        "IFJ incident record",
+        "https://www.ifj.org/war-in-gaza"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Anti-Tank Commander and Company Commander in the Northern Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Bilal Mohammed Khalil Abu Matar",
+    "dossier": "bilal-mohammed-khalil-abu-matar",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing",
+      "record": true
+    }
+  },
+  {
+    "name": "Mohammed Dawoud Khalil Al-Daya",
+    "dossier": "mohammed-dawoud-khalil-al-daya",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the New Military Propaganda Unit",
+      "record": true,
+      "link": "https://www.idf.il/media/3n5plgwi/mohammed-dawoud-khalil-al-daya.pdf"
+    }
+  },
+  {
+    "name": "Osama Ahmed Mohammed Balousha",
+    "dossier": "osama-ahmed-mohammed-balousha",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Deputy Squad Commander in the Gaza Brigade",
+      "record": true,
+      "link": "https://www.idf.il/media/gqsexcov/%D7%90%D7%95%D7%A1%D7%90%D7%9E%D7%94-%D7%90%D7%97%D7%9E%D7%93-%D7%9E%D7%97%D7%9E%D7%93-%D7%91%D7%A2%D7%9C%D7%95%D7%A9%D7%94.pdf"
+    }
+  },
+  {
+    "name": "Ahmed Asaad Mohammed Abu Mutair",
+    "dossier": "ahmed-asaad-mohammed-abu-mutair",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Commander of the Military Quality Unit, Production Headquarters",
+      "record": true
+    },
+    "note": "The IDF links a recovered production-unit excerpt in support of a military quality-control role. IFJ recorded that an October 19, 2025 strike killed him at the premises of his broadcast employer. The public evidence reviewed leaves the timing and operational nature of the alleged role open.",
+    "sources": [
+      [
+        "IFJ incident record",
+        "https://www.ifj.org/media-centre/reports/detail/palestine-at-least-200-journalists-and-media-workers-killed-in-gaza/category/press-releases"
+      ]
+    ]
+  },
+  {
+    "name": "Mohammed Abdullah Mohammed Meshmesh",
+    "dossier": "mohammed-abdullah-mohammed-meshmesh",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Department Commander in the 4th Company, Nuseirat Battalion, Central Camps Brigade",
+      "record": true
+    },
+    "note": "The IDF dossier links to material it identifies as a military company’s operational plan and alleges a command role. IFJ records a July 15, 2024 strike in Nuseirat and identifies him as a radio programme director. The plan excerpt is a lead. The public sources reviewed do not independently establish when he held the alleged command.",
+    "sources": [
+      [
+        "IFJ incident record",
+        "https://www.ifj.org/media-centre/reports/detail/palestine-at-least-200-journalists-and-media-workers-killed-in-gaza/category/press-releases"
+      ]
+    ]
+  },
+  {
+    "name": "Rashid Farid Omar Babli",
+    "dossier": "rashid-farid-omar-babli",
+    "outcome": "supported",
+    "aliases": [
+      "Rasheed Albably"
+    ],
+    "note": "CPJ cited engagement in combat when it removed this case. The correction gives the outcome. The public record reviewed here leaves the specific combat activity or continuity through the death date open.",
+    "sources": [
+      [
+        "CPJ correction",
+        "https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections"
+      ]
+    ]
+  },
+  {
+    "name": "Fadi Hassouna",
+    "dossier": "fadi-hassouna",
+    "outcome": "unresolved",
+    "aliases": [
+      "Fadi Hassouna"
+    ],
+    "note": "He was among five people killed in a strike on an Al-Quds Al-Youm broadcasting van in Nuseirat on December 26, 2024. The IDF alleged a Palestinian Islamic Jihad role. Public records reviewed leave his combat function at the time of the strike unverified.",
+    "sources": [
+      [
+        "Amit Institute summary of both accounts",
+        "https://www.terrorism-info.org.il/en/summary-of-terrorist-events-december-2024/"
+      ],
+      [
+        "IDF response to CPJ",
+        "https://www.idf.il/en/mini-sites/idf-response-to-cpjs-report-from-february-12th-2025/"
+      ],
+      [
+        "CPJ report on the broadcasting van strike",
+        "https://cpj.org/2024/12/israeli-strike-kills-5-al-quds-al-youm-tv-journalists-in-central-gaza/"
+      ],
+      [
+        "CPJ case record",
+        "https://cpj.org/data/people/fadi-hassouna/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Mahmoud Mohammed Jahjouh",
+    "dossier": "mahmoud-mohammed-jahjouh",
+    "outcome": "unresolved",
+    "note": "A Palestinian incident account and MADA’s reporting place the fatal strike at his home in May 2024. The IDF publishes an excerpt in support of its military allegation. The evidence reviewed does not show that the claimed role continued through the strike.",
+    "sources": [
+      [
+        "MADA annual report",
+        "https://www.madacenter.org/files/annual%20Rep2024E.pdf"
+      ],
+      [
+        "Palestinian death record",
+        "https://gigaza.org/en/martyrs/mahmoud-mohammed-jahjouh/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military wing",
+      "record": true
+    }
+  },
+  {
+    "name": "Hamza Yousef Mohammed Abu Salmiya",
+    "dossier": "hamza-yousef-mohammed-abu-salmiya",
+    "outcome": "unresolved",
+    "note": "The Amit Institute cites a recovered document placing his entry into Hamas’s military wing in 2018. The same report dates his death to the October 27, 2024 strike at Asma School. The earlier entry provides a lead; the public record reviewed leaves his duties in October 2024 unclear.",
+    "sources": [
+      [
+        "Amit Institute case entry",
+        "https://www.terrorism-info.org.il/app/uploads/2025/12/172_25_E.pdf"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Field Operative in the Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Muntasir Mustafa Hassani Al-Sawwaf",
+    "dossier": "muntasir-mustafa-hassani-al-sawwaf",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Support Platoon, Gaza Brigade",
+      "record": true,
+      "link": "https://www.idf.il/media/ijhhi2qp/your-paragraph-text-3.pdf"
+    }
+  },
+  {
+    "name": "Hamza Abdel Rahman Mustafa Mortaja",
+    "dossier": "hamza-abdel-rahman-mustafa-mortaja",
+    "outcome": "unresolved",
+    "note": "The released IDF excerpt purports to record enlistment in 2012 and activity in 2018. He was killed while filming a 2024 report at a school shelter, according to a review of the case. A record tracing the claimed military role into 2024 remains missing.",
+    "sources": [
+      [
+        "Review of the file and report",
+        "https://www.972mag.com/israeli-army-gaza-journalists-terrorists-debunked/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Field Observer in the Observation Operations Room, Intelligence Department, Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Ayman Ibrahim Ghazi Haniyeh",
+    "dossier": "ayman-ibrahim-ghazi-haniyeh",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Intelligence Staff",
+      "record": true
+    }
+  },
+  {
+    "name": "Mohammed Ismail Mohammed Al-Kuwaifi",
+    "dossier": "mohammed-ismail-mohammed-al-kuwaifi",
+    "outcome": "unresolved",
+    "note": "The IDF’s released excerpt is linked to an alleged engineering command. Riwaq records a death on September 15, 2025. A 2024 MADA account concerns a similarly named Shehab editor with a different patronymic, so that record cannot securely fill the gap in this case.",
+    "sources": [
+      [
+        "Riwaq record",
+        "https://riwaqpress.org/en/role/producer/"
+      ],
+      [
+        "MADA’s earlier account",
+        "https://www.madacenter.org/en/article/1480/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Squad Commander in the Engineering Platoon, Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Faisal Abdullah Mohammed Abu Al-Qumsan",
+    "dossier": "faisal-abdullah-mohammed-abu-al-qumsan",
+    "outcome": "unresolved",
+    "aliases": [
+      "Faisal Abu al-Qumsan"
+    ],
+    "note": "He was among five people killed in a strike on an Al-Quds Al-Youm broadcasting van in Nuseirat on December 26, 2024. The IDF alleged a Palestinian Islamic Jihad role. Public records reviewed leave his combat function at the time of the strike unverified.",
+    "sources": [
+      [
+        "Amit Institute summary of both accounts",
+        "https://www.terrorism-info.org.il/en/summary-of-terrorist-events-december-2024/"
+      ],
+      [
+        "IDF response to CPJ",
+        "https://www.idf.il/en/mini-sites/idf-response-to-cpjs-report-from-february-12th-2025/"
+      ],
+      [
+        "CPJ report on the broadcasting van strike",
+        "https://cpj.org/2024/12/israeli-strike-kills-5-al-quds-al-youm-tv-journalists-in-central-gaza/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Deputy Platoon Commander in the Central Camps Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Mohammed Iyad Khamis Al-Ladda",
+    "dossier": "mohammed-iyad-khamis-al-ladda",
+    "outcome": "unresolved",
+    "aliases": [
+      "Mohammed al-Lada’a"
+    ],
+    "note": "He was among five people killed in a strike on an Al-Quds Al-Youm broadcasting van in Nuseirat on December 26, 2024. The IDF alleged a Palestinian Islamic Jihad role. Public records reviewed leave his combat function at the time of the strike unverified.",
+    "sources": [
+      [
+        "Amit Institute summary of both accounts",
+        "https://www.terrorism-info.org.il/en/summary-of-terrorist-events-december-2024/"
+      ],
+      [
+        "IDF response to CPJ",
+        "https://www.idf.il/en/mini-sites/idf-response-to-cpjs-report-from-february-12th-2025/"
+      ],
+      [
+        "CPJ report on the broadcasting van strike",
+        "https://cpj.org/2024/12/israeli-strike-kills-5-al-quds-al-youm-tv-journalists-in-central-gaza/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Combat Operative in the Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Ayman Nihad Abdel Rahman Al-Jadi",
+    "dossier": "ayman-nihad-abdel-rahman-al-jadi",
+    "outcome": "unresolved",
+    "aliases": [
+      "Ayman al-Jadi"
+    ],
+    "note": "He was among five people killed in a strike on an Al-Quds Al-Youm broadcasting van in Nuseirat on December 26, 2024. The IDF alleged a Palestinian Islamic Jihad role. Public records reviewed leave his combat function at the time of the strike unverified.",
+    "sources": [
+      [
+        "Amit Institute summary of both accounts",
+        "https://www.terrorism-info.org.il/en/summary-of-terrorist-events-december-2024/"
+      ],
+      [
+        "IDF response to CPJ",
+        "https://www.idf.il/en/mini-sites/idf-response-to-cpjs-report-from-february-12th-2025/"
+      ],
+      [
+        "CPJ report on the broadcasting van strike",
+        "https://cpj.org/2024/12/israeli-strike-kills-5-al-quds-al-youm-tv-journalists-in-central-gaza/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Security Officer and Cell Commander in the Naval Unit",
+      "record": true
+    }
+  },
+  {
+    "name": "Hossam Basel Abdel Karim Shabat",
+    "dossier": "hossam-basel-abdel-karim-shabat",
+    "outcome": "unresolved",
+    "aliases": [
+      "Hossam Shabat"
+    ],
+    "note": "The IDF published a screenshot it attributes to a 2019 training list. Its strike statement called him a sniper and its later profile describes an anti-tank role. Free Press Unlimited reviewed the public records. They leave a combat assignment through the March 2025 strike unverified.",
+    "sources": [
+      [
+        "Free Press Unlimited investigation",
+        "https://www.freepressunlimited.org/en/from-tagging-to-targeting"
+      ],
+      [
+        "CPJ case record",
+        "https://cpj.org/data/people/hossam-shabat/"
+      ],
+      [
+        "IDF training evidence and strike statement",
+        "https://www.idf.il/en/mini-sites/idf-press-releases-israel-at-war/march-25-pr/how-hamas-used-al-jazeera-journalist-hossam-basel-abdul-karim-shabat-as-cover-for-sniper-in-beit-hanoun/"
+      ],
+      [
+        "Free Press Unlimited, Appendix 1",
+        "https://www.freepressunlimited.org/sites/default/files/documents/Investigation%20report%20-%20From%20tagging%20to%20targeting%20-%2020%20november%202026.pdf"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Anti-tank Operative in the Beit Hanoun Battalion, Northern Gaza Brigade",
+      "record": true,
+      "link": "https://www.idf.il/media/xhpdaa02/31e3f53d-e565-4160-9f82-806bd04e048f.pdf"
+    }
+  },
+  {
+    "name": "Hamza Wael Hamdan Al-Dahdouh",
+    "dossier": "hamza-wael-hamdan-al-dahdouh",
+    "outcome": "unresolved",
+    "aliases": [
+      "Hamza Al-Dahdouh",
+      "Hamza Dahdouh"
+    ],
+    "note": "The Washington Post examined footage from a recovered memory card from the same reporting trip. It showed no soldiers or military vehicles in the recorded field. The footage provides a check on the immediate strike narrative. A continuing combat role remains unverified.",
+    "sources": [
+      [
+        "Washington Post footage investigation",
+        "https://www.washingtonpost.com/world/2024/03/19/gaza-journalists-killed-israel-al-jazeera-footage/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Ismail Maher Khamis Al-Ghoul",
+    "dossier": "ismail-maher-khamis-al-ghoul",
+    "outcome": "unresolved",
+    "aliases": [
+      "Ismail Al Ghoul"
+    ],
+    "note": "The earlier IDF release placed the alleged rank in 2007, when he was about ten. A later document reviewed by +972 gives a different recruitment age. The discrepancy limits the earlier file’s value. The available excerpts do not establish his military role through the July 2024 strike.",
+    "sources": [
+      [
+        "Washington Post investigation",
+        "https://www.washingtonpost.com/world/2024/08/02/al-jazeera-ghoul-death-israel-strike/"
+      ],
+      [
+        "Comparison of both IDF versions",
+        "https://www.972mag.com/israeli-army-gaza-journalists-terrorists-debunked/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Anas Jamal Mahmoud Al-Sharif",
+    "dossier": "anas-jamal-mahmoud-al-sharif",
+    "outcome": "unresolved",
+    "aliases": [
+      "Anas al-Sharif"
+    ],
+    "note": "The IDF released excerpts from what it describes as Hamas records. They assign varying duties, including artillery command. Free Press Unlimited traced the latest dated records it examined to April 2023 and found no original files available for independent authentication. The August 2025 role remains unverified.",
+    "sources": [
+      [
+        "Free Press Unlimited investigation",
+        "https://www.freepressunlimited.org/en/from-tagging-to-targeting"
+      ],
+      [
+        "Free Press Unlimited, Appendix 1",
+        "https://www.freepressunlimited.org/sites/default/files/documents/Investigation%20report%20-%20From%20tagging%20to%20targeting%20-%2020%20november%202026.pdf"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Company-level Military Officer in the Artillery Company, Northern Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Mahmoud Imad Hassan Aslim",
+    "dossier": "mahmoud-imad-hassan-aslim",
+    "outcome": "unresolved",
+    "note": "The IDF attributed a March 2025 strike to a Hamas and Palestinian Islamic Jihad group and alleged that Aslim led an engineering cell. The charity said the killed team was carrying out aid work. The published excerpt and competing accounts leave his role during that operation open.",
+    "sources": [
+      [
+        "Washington Post interviews and IDF account",
+        "https://www.washingtonpost.com/world/2025/03/15/gaza-khair-foundation-israel-hamas-ceasefire/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Cell Commander in the Gaza Brigade",
+      "record": true
+    }
+  },
+  {
+    "name": "Mahmoud Yahya Rushdi Al-Sarraj",
+    "dossier": "mahmoud-yahya-rushdi-al-sarraj",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Engineering Operative in the Engineering Department, Gaza Brigade",
+      "record": true
+    },
+    "note": "The IDF released a recovered-record excerpt in support of an engineering role and alleged that the March 2025 strike targeted a group operating a drone in Beit Lahia. The available reporting attributes that operational claim to the IDF. It does not independently identify what Al-Sarraj was doing when killed.",
+    "sources": [
+      [
+        "Ynet account of the IDF release",
+        "https://www.ynetnews.com/article/rk1qgjehje"
+      ]
+    ]
+  },
+  {
+    "name": "Mohammed Fouad Jaser Sayed",
+    "dossier": "mohammed-fouad-jaser-sayed",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Khalil Ibrahim Abu Athra",
+    "dossier": "khalil-ibrahim-abu-athra",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military wing"
+    }
+  },
+  {
+    "name": "Hassan Marzouk Hassan Sammour",
+    "dossier": "hassan-marzouk-hassan-sammour",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Anas Ibrahim Hussein Abu Shamala",
+    "dossier": "anas-ibrahim-hussein-abu-shamala",
+    "outcome": "unresolved",
+    "note": "The IDF alleges entry into Israel on October 7, 2023. Contemporary press records place his death on October 9 in Gaza. An original record tying his own actions to combat on October 7 or establishing that a combat role continued through October 9 remains outstanding.",
+    "sources": [
+      [
+        "Incident records and contemporary reporting",
+        "https://www.skeyesmedia.org/en/News/Reports/10-12-2023/11131"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Ahmed Bakr Mahmoud Al-Louh",
+    "dossier": "ahmed-bakr-mahmoud-al-louh",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Ahmed Rouhi Abdel Hamid Mansour",
+    "dossier": "ahmed-rouhi-abdel-hamid-mansour",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Issam Kamal Sobhi Mousa",
+    "dossier": "issam-kamal-sobhi-mousa",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Amer Hussein Farajallah",
+    "dossier": "mohammed-amer-hussein-farajallah",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Abdullah Maher Ahmed Al-Sousi",
+    "dossier": "abdullah-maher-ahmed-al-sousi",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Suleiman Hani Suleiman Hajjaj",
+    "dossier": "suleiman-hani-suleiman-hajjaj",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Ali Salem Sayed Abu Ajwa",
+    "dossier": "ali-salem-sayed-abu-ajwa",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Abdel Rahman Khader Abd Bahr",
+    "dossier": "abdel-rahman-khader-abd-bahr",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Rizq Mohammed Ghazi Rushdi Al-Gharabli",
+    "dossier": "rizq-mohammed-ghazi-rushdi-al-gharabli",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Wael Ibrahim Salem Abu Quffah",
+    "dossier": "wael-ibrahim-salem-abu-quffah",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Khaled Ahmed Haban Abu Seif",
+    "dossier": "khaled-ahmed-haban-abu-seif",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Amjad Abdel Rahim Abdel Qader Jahjouh",
+    "dossier": "amjad-abdel-rahim-abdel-qader-jahjouh",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Omar Salah Saleh Al-Derawi",
+    "dossier": "omar-salah-saleh-al-derawi",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Imad Mohammed Mansour",
+    "dossier": "mohammed-imad-mohammed-mansour",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Khader Ahmed Salama",
+    "dossier": "mohammed-khader-ahmed-salama",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Abdel Aziz Mohammed Haris",
+    "dossier": "mohammed-abdel-aziz-mohammed-haris",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Ayman Hamad Abdel Muati Rifati",
+    "dossier": "ayman-hamad-abdel-muati-rifati",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Hassan Hassan Al-Bayari",
+    "dossier": "mohammed-hassan-hassan-al-bayari",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Hani Ibrahim Salim Madhoun",
+    "dossier": "hani-ibrahim-salim-madhoun",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Tohami Abdel Salam Al-Salhi",
+    "dossier": "mohammed-tohami-abdel-salam-al-salhi",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mahmoud Samir Misbah Al-Basos",
+    "dossier": "mahmoud-samir-misbah-al-basos",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Abdel Fattah Nazmi Abd Rabbo",
+    "dossier": "mohammed-abdel-fattah-nazmi-abd-rabbo",
+    "outcome": "unresolved",
+    "note": "His brother stated that he was a working journalist and a member of the Palestinian Journalists Syndicate. The IDF says it relied on multiple intelligence sources. The public dossier does not disclose what those sources were or give a dated record of a combat role.",
+    "sources": [
+      [
+        "Family account and review of the IDF file",
+        "https://www.972mag.com/israeli-army-gaza-journalists-terrorists-debunked/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Musab Mohammed Zaid Abu Zaid",
+    "dossier": "musab-mohammed-zaid-abu-zaid",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Imad Said Labbad",
+    "dossier": "mohammed-imad-said-labbad",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Islam Hisham Riyad Quneita",
+    "dossier": "islam-hisham-riyad-quneita",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mustafa Said Zuhdi Thuraya",
+    "dossier": "mustafa-said-zuhdi-thuraya",
+    "outcome": "unresolved",
+    "aliases": [
+      "Mustafa Thuraya"
+    ],
+    "note": "The Washington Post examined footage recovered from Thuraya’s drone after the strike. The recorded field showed no soldiers or military vehicles. A continuing combat role remains unverified.",
+    "sources": [
+      [
+        "Washington Post footage investigation",
+        "https://www.washingtonpost.com/world/2024/03/19/gaza-journalists-killed-israel-al-jazeera-footage/"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Yahya Munir Asaad Sabeih",
+    "dossier": "yahya-munir-asaad-sabeih",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Adam Zakaria Mahmoud Abu Harbid",
+    "dossier": "adam-zakaria-mahmoud-abu-harbid",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Hossam Mahmoud Hassan Mubarak",
+    "dossier": "hossam-mahmoud-hassan-mubarak",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mousa Anan Mohammed Al-Barsh",
+    "dossier": "mousa-anan-mohammed-al-barsh",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Sari Jamal Mohammed Mansour",
+    "dossier": "sari-jamal-mohammed-mansour",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Rami Hisham Mohammed Bdair",
+    "dossier": "rami-hisham-mohammed-bdair",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Karam Ahmed Atta Abu Ajairam",
+    "dossier": "karam-ahmed-atta-abu-ajairam",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mutaz Mustafa Mahmoud Al-Ghafri",
+    "dossier": "mutaz-mustafa-mahmoud-al-ghafri",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Popular Resistance Committees · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Baraa Ali Ahmed Daghish",
+    "dossier": "baraa-ali-ahmed-daghish",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Imad Mohammed Al-Sultan",
+    "dossier": "mohammed-imad-mohammed-al-sultan",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Atef Deeb Hijazi",
+    "dossier": "mohammed-atef-deeb-hijazi",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Ibrahim Abdel Karim Mohammed Daher",
+    "dossier": "ibrahim-abdel-karim-mohammed-daher",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Issa Abu Saada",
+    "dossier": "mohammed-issa-abu-saada",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Issam Mohammed Sobhi Bahar",
+    "dossier": "issam-mohammed-sobhi-bahar",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Hassouna Yasser Hassouna Salim",
+    "dossier": "hassouna-yasser-hassouna-salim",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Ahmed Mahmoud Mohammed Al-Qara",
+    "dossier": "ahmed-mahmoud-mohammed-al-qara",
+    "outcome": "acknowledged",
+    "aliases": [
+      "Ahmed Al-Qara"
+    ],
+    "note": "A Hamas military-wing memorial and accounts describing him as a commander support an armed-group lead. CPJ removed the record on media eligibility grounds. The Amit Institute dates his death to a November 10, 2023 strike near Khuza’a. Specific combat duties at the time remain unverified.",
+    "sources": [
+      [
+        "Notice and image references",
+        "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+      ],
+      [
+        "Amit Institute case review",
+        "https://www.terrorism-info.org.il/app/uploads/2024/02/E_013_24.pdf"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    },
+    "notice": {
+      "issuer": "Hamas military wing",
+      "date": "November 2025",
+      "claim": "Named as a fighter in the al-Qassam Brigades.",
+      "source": "https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf"
+    }
+  },
+  {
+    "name": "Mohammed Abdel Khaleq Mohammed Al-Iff",
+    "dossier": "mohammed-abdel-khaleq-mohammed-al-iff",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Jabr Mahmoud Jabr Abu Hadrous",
+    "dossier": "jabr-mahmoud-jabr-abu-hadrous",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mohammed Misbah Mohammed Abu Dayer",
+    "dossier": "mohammed-misbah-mohammed-abu-dayer",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Alaa Suleiman Hamad Abu Muammar",
+    "dossier": "alaa-suleiman-hamad-abu-muammar",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mahmoud Imad Atiya Issa",
+    "dossier": "mahmoud-imad-atiya-issa",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Samir Hasna Mohammed Al-Rifai",
+    "dossier": "samir-hasna-mohammed-al-rifai",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Abdullah Ahmed Youssef Al-Jamal",
+    "dossier": "abdullah-ahmed-youssef-al-jamal",
+    "outcome": "confirmed",
+    "aliases": [
+      "Abdallah Aljamal",
+      "Abdullah Al-Jamal"
+    ],
+    "note": "Former hostages identified Aljamal as a captor at the family home in Nuseirat, where three men remained confined until their June 8, 2024 rescue. The hostages describe his role through that operation in interviews and a U.S. civil filing. Local witnesses separately confirmed his death during the rescue at the home. The evidence supports ongoing participation in holding the hostages through the raid. His precise actions in the moment he was shot remain disputed.",
+    "sources": [
+      [
+        "Almog Meir Jan interview account",
+        "https://www.jpost.com/israel-hamas-war/article-811401"
+      ],
+      [
+        "Andrey Kozlov interview",
+        "https://www.ynetnews.com/article/b1lzdw0pa"
+      ],
+      [
+        "Hostages’ amended complaint, allegations",
+        "https://www.holtzmanvogel.com/uploads/ECF-041-22125-Jan-v-PeopleMedia-Amended-Complaint-1.pdf"
+      ],
+      [
+        "Wall Street Journal interviews with local residents",
+        "https://www.wsj.com/world/middle-east/the-hostages-next-door-inside-a-notable-gaza-familys-dark-secret-2896f6aa"
+      ],
+      [
+        "Federal court’s procedural ruling",
+        "https://docs.justia.com/cases/federal/district-courts/washington/wawdce/3%3A2024cv05553/337008/55"
+      ]
+    ],
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Mahmoud Issam Ibrahim Wadi",
+    "dossier": "mahmoud-issam-ibrahim-wadi",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Ahmed Jamal Mohammed Madhoun",
+    "dossier": "ahmed-jamal-mohammed-madhoun",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Hamas · Military Operative in the Military Wing"
+    }
+  },
+  {
+    "name": "Bilal Mohammed Rabah Rajab",
+    "dossier": "bilal-mohammed-rabah-rajab",
+    "outcome": "unresolved",
+    "idfEvidence": {
+      "role": "Palestinian Islamic Jihad · Military Operative in the the Military Wing"
+    }
+  }
+]

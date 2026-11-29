@@ -1,0 +1,129 @@
+:where(a[href]) {
+  color: var(--accent2, var(--accent, #f0ab6a));
+  text-underline-offset: 3px;
+}
+
+.meridian-brand {
+  color: var(--ink, #f0f0f0);
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  text-decoration: none;
+}
+
+.meridian-brand-wide {
+  display: block;
+  position: relative;
+  width: clamp(300px, 39vw, 448px);
+  max-width: 100%;
+  aspect-ratio: 4.5;
+  overflow: hidden;
+  mix-blend-mode: screen;
+}
+
+.meridian-brand-wide img {
+  position: absolute;
+  top: 53%;
+  left: 50%;
+  display: block;
+  width: 116%;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
+
+.meridian-data-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: var(--accent2, var(--accent, #f0ab6a));
+  font-size: 14px;
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+
+.meridian-data-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.meridian-data-icon {
+  position: relative;
+  flex: 0 0 19px;
+  height: 19px;
+  overflow: hidden;
+}
+
+.meridian-data-icon img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 178%;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
+
+.explorer-footer {
+  display: block;
+  padding: 0;
+  border-top: 1px solid var(--line, #303034);
+}
+
+.explorer-footer-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 4px 16px;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding: 12px clamp(18px, 6vw, 72px);
+}
+
+.explorer-footer-name,
+.explorer-footer-publisher {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.explorer-footer-name {
+  color: var(--accent2, var(--accent, #f0ab6a));
+}
+
+.explorer-footer-publisher {
+  color: var(--muted, #a6a5a8);
+}
+
+.explorer-footer .meridian-data-link {
+  justify-self: end;
+  white-space: nowrap;
+}
+
+@media (max-width: 680px) {
+  .meridian-brand-wide {
+    width: clamp(250px, 74vw, 330px);
+  }
+
+  .explorer-footer-inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+  }
+
+  .explorer-footer-name {
+    align-self: end;
+  }
+
+  .explorer-footer-publisher {
+    grid-column: 1;
+    align-self: start;
+  }
+
+  .explorer-footer .meridian-data-link {
+    grid-column: 2;
+    grid-row: 1 / 3;
+  }
+}

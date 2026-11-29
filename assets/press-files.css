@@ -1,0 +1,96 @@
+.press-files-counts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .5rem;
+  margin: 1rem 0;
+}
+
+@media (max-width: 640px) {
+  .press-files-counts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.press-files [hidden] {
+  display: none;
+}
+
+.press-files-counts > div {
+  padding: clamp(.6rem, 2vw, 1rem);
+  border: 1px solid #282a2e;
+  border-radius: .55rem;
+}
+
+.press-files-counts dd {
+  margin: 0;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.press-files-counts dt {
+  font-size: .875rem;
+}
+
+.press-files-method {
+  max-width: 76ch;
+}
+
+.press-files-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+
+.press-files-controls label {
+  flex: 1 1 12rem;
+  display: grid;
+  gap: .25rem;
+}
+
+.press-files-controls input,
+.press-files-controls select,
+#press-files-more {
+  color: inherit;
+  background: #101113;
+  border: 1px solid #37393f;
+  border-radius: .4rem;
+  font: inherit;
+  padding: .5rem .65rem;
+  min-width: 0;
+}
+
+.press-files-list {
+  list-style: none;
+  padding: 0;
+}
+
+.press-files-list > li {
+  border-top: 1px solid #282a2e;
+  padding: .65rem 0;
+}
+
+.press-files-list summary {
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.press-files-list summary span {
+  display: inline-block;
+  margin-left: .65rem;
+  color: #a7a7ac;
+  font-size: .875rem;
+}
+
+.press-files-list p {
+  margin: .45rem 0;
+}
+
+.press-files-list a {
+  display: inline-block;
+  margin-right: .75rem;
+}
+
+#press-files-more {
+  cursor: pointer;
+}

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08090b">
+  <meta name="description" content="Case reviews of journalist deaths in Gaza and Israel, including evidence of reporting, combat roles, and who carried out the attacks.">
+  <title>Journalist deaths | Meridian Public Explorer</title>
+  <!-- Meridian share metadata -->
+<link rel="canonical" href="https://elevenglobal.net/meridian/journalist-review.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://elevenglobal.net/meridian/journalist-review.html">
+<meta property="og:title" content="Meridian | Israel–Gaza Public Explorer">
+<meta property="og:description" content="An Eleven Global project documenting public claims and incidents in Israel–Gaza.">
+<meta property="og:image" content="https://elevenglobal.net/meridian/assets/meridian-x-card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Meridian by Eleven Global, Israel–Gaza Public Explorer logo on black.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meridian | Israel–Gaza Public Explorer">
+<meta name="twitter:description" content="An Eleven Global project documenting public claims and incidents in Israel–Gaza.">
+<meta name="twitter:image" content="https://elevenglobal.net/meridian/assets/meridian-x-card.jpg">
+<meta name="twitter:image:alt" content="Meridian by Eleven Global, Israel–Gaza Public Explorer logo on black.">
+<!-- End Meridian share metadata -->
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/meridian-public-brand.css">
+  <link rel="stylesheet" href="assets/press-files.css">
+  <script src="assets/press-files.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="meridian-brand" href="index.html" aria-label="Meridian Public Explorer home">
+      <span class="meridian-brand-wide"><img src="assets/meridian-logo.jpg" width="2172" height="724" alt=""></span>
+    </a>
+  </header>
+  <main class="investigations detail-page">
+    <a class="registry-back" href="index.html#INV-JOUR">← All investigations</a>
+    <article class="investigation-card infra-review" aria-labelledby="journalist-title">
+      <header>
+        <h1 id="journalist-title">Journalist deaths</h1>
+        <p>Individual cases from Gaza and Israel, including what each person was doing, who carried out the attack, and the evidence for any combat role.</p>
+      </header>
+
+      <section class="infra-section" aria-labelledby="journalist-death-toll">
+        <h2 id="journalist-death-toll">Reported deaths</h2>
+        <p>As of November 4, 2026, the International Federation of Journalists reported at least <strong>200 Palestinian journalists and media workers killed in Gaza</strong> since October 7, 2023. <a href="https://www.ifj.org/media-centre/news/detail/category/press-releases/article/palestine-at-least-200-journalists-and-media-workers-killed-in-gaza" target="_blank" rel="noopener noreferrer">IFJ tally</a></p>
+        <p>The Committee to Protect Journalists’ September 24 tally recorded <strong>190 deaths in Gaza</strong>, including 189 people it attributed to Israeli forces and one to an armed group. It also recorded <strong>four killed by Hamas in Israel</strong>. Both trackers count media workers alongside journalists. <a href="https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/" target="_blank" rel="noopener noreferrer">CPJ tally</a></p>
+      </section>
+
+      <section id="press-files" class="infra-section press-files" aria-labelledby="press-files-title">
+        <h2 id="press-files-title">IDF Press Files review</h2>
+        <p id="press-files-progress" aria-live="polite">Loading the 170-name roster…</p>
+        <dl class="press-files-counts" hidden>
+          <div><dd id="press-confirmed"></dd><dt>Combat role verified at death</dt></div>
+          <div><dd id="press-supported"></dd><dt>CPJ findings</dt></div>
+          <div><dd id="press-acknowledged"></dd><dt>Claimed by armed wing</dt></div>
+          <div><dd id="press-unresolved"></dd><dt>Unresolved</dt></div>
+        </dl>
+        <p>The IDF identified all 170 people on the roster as armed-group operatives. Its public dossiers include personnel records, images and death notices. Meridian matched <a id="press-notice-count" href="?outcome=notice#press-files">armed-wing acknowledgments</a> to named people. Some also appear in CPJ’s findings. <a href="https://www.idf.il/en/mini-sites/the-press-files/" target="_blank" rel="noopener noreferrer">IDF roster</a></p>
+        <p class="press-files-method">An ongoing combat role qualifies even if the person was away from fighting when killed. Direct participation can also establish a case. CPJ’s published findings include removals for combat or active military membership. <a href="https://cpj.org/data-methodology/" target="_blank" rel="noopener noreferrer">CPJ methodology</a> · <a href="https://apnews.com/article/746767e9e348b4fbb1607ba4180e8c11" target="_blank" rel="noopener noreferrer">AP reporting on the CPJ review</a></p>
+        <details class="infra-entry infra-case">
+          <summary><strong>Search all 170 cases</strong><span>Find a person by name or filter by outcome.</span></summary>
+          <div class="infra-entry-body">
+            <div class="press-files-controls">
+              <label>Search by name<input id="press-files-search" type="search" autocomplete="off" placeholder="Enter a name"></label>
+              <label>Filter<select id="press-files-filter">
+                <option value="">All outcomes</option>
+                <option value="confirmed">Combat role verified at death</option>
+                <option value="supported">CPJ finding</option>
+                <option value="acknowledged">Claimed by armed wing</option>
+                <option value="unresolved">Unresolved</option>
+                <option value="pending">Pending</option>
+                <optgroup label="Evidence">
+                  <option value="notice">All armed-wing acknowledgments</option>
+                </optgroup>
+              </select></label>
+            </div>
+            <p id="press-files-results" role="status"></p>
+            <ul id="press-files-list" class="press-files-list"></ul>
+            <button id="press-files-more" type="button" hidden>Show more cases</button>
+          </div>
+        </details>
+      </section>
+
+      <section class="infra-section" aria-labelledby="journalist-cases">
+        <h2 id="journalist-cases">Cases</h2>
+        <details id="documented-combat-roles" class="infra-entry infra-case">
+          <summary>
+            <strong>Documented combat roles</strong>
+            <span>CPJ removed 19 entries after finding evidence of engagement in combat in its September 2026 review.</span>
+          </summary>
+          <div class="infra-entry-body">
+            <h4>Mostafa Bakeer</h4>
+            <p>CPJ listed Bakeer among the people removed for engagement in combat. The IDF dossier identifies him as Mustafa Kamal Abdel Qader Bekir and places him in Hamas. A separate review by CAMERA cites an April 2026 obituary from Hamas’s military wing identifying him as one of its fighters. The records support a Hamas combat role. His precise activity at the time of death remains unverified here. <a href="https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Individuals%20removed%20after%20new%20research%20established%20engagement%20in%20combat" target="_blank" rel="noopener noreferrer">CPJ corrections</a> · <a href="https://www.idf.il/en/mini-sites/the-press-files/mustafa-kamal-abdel-qader-bekir/" target="_blank" rel="noopener noreferrer">IDF dossier</a> · <a href="https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf#page=2" target="_blank" rel="noopener noreferrer">CAMERA’s obituary reference</a></p>
+            <h4>Hilmi al-Faqaawi</h4>
+            <p>CPJ originally documented al-Faqaawi’s work as a social media manager for Palestine Today TV and his death in the April 7, 2025 strike on a tent at Nasser Hospital. CPJ later removed him for engagement in combat. The IDF lists him in Palestinian Islamic Jihad and describes both an administrative role and a command role. The records support a combat role. His specific duties at the time of the strike remain unresolved. <a href="https://cpj.org/data/people/hilmi-al-faqaawi/" target="_blank" rel="noopener noreferrer">CPJ individual record</a> · <a href="https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Individuals%20removed%20after%20new%20research%20established%20engagement%20in%20combat" target="_blank" rel="noopener noreferrer">CPJ corrections</a> · <a href="https://www.idf.il/en/mini-sites/the-press-files/hilmi-mahmoud-hilmi-al-faqawi/" target="_blank" rel="noopener noreferrer">IDF dossier</a></p>
+            <h4>Mohamed Nabil Al-Zaq</h4>
+            <p>CPJ removed Al-Zaq for engagement in combat. CAMERA cites an obituary from Palestinian Islamic Jihad’s armed wing naming him as a commander and describes footage of him armed and addressing the group. The records support a combat role in Palestinian Islamic Jihad. The available material leaves his exact activity when killed unresolved. <a href="https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Individuals%20removed%20after%20new%20research%20established%20engagement%20in%20combat" target="_blank" rel="noopener noreferrer">CPJ corrections</a> · <a href="https://freebeacon.com/wp-content/uploads/2026/11/International-Federation-of-Journalists-List.pdf#page=2" target="_blank" rel="noopener noreferrer">CAMERA’s record references</a></p>
+            <h4>Abdullah Iyad Breis</h4>
+            <p>CPJ removed Breis for engagement in combat. The IDF separately identifies him as a squad commander in a Hamas military propaganda department and names an educational channel as his reported media employer. The CPJ finding supports a combat role. The IDF description provides a lead on military media work. The available sources leave his specific duties and actions when killed unresolved. <a href="https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Individuals%20removed%20after%20new%20research%20established%20engagement%20in%20combat" target="_blank" rel="noopener noreferrer">CPJ corrections</a> · <a href="https://www.idf.il/en/mini-sites/the-press-files/abdullah-iyad-al-abd-breis/" target="_blank" rel="noopener noreferrer">IDF dossier</a></p>
+          </div>
+        </details>
+
+        <details id="hassan-aslih" class="infra-entry infra-case">
+          <summary>
+            <strong>Hassan Aslih · Nasser Hospital</strong>
+            <span>A purported Hamas battalion roster identifies Aslih in a media unit. His duties and combat status at the time of death remain unresolved.</span>
+          </summary>
+          <div class="infra-entry-body">
+            <h4>Death and military evidence</h4>
+            <p>The IDF acknowledged killing Aslih on May 13, 2025, at Nasser Hospital, where he was receiving treatment after an earlier strike. It published what it described as a Hamas battalion roster and identified him in a media platoon. The IDF also alleged that he entered Israel alongside armed fighters on October 7 and filmed the attack as part of Hamas’s operation. Aslih confirmed he covered the attack and said in a 2023 interview that he learned of it after it began and denied having Hamas ties. The record gives a specific lead about an organized media role. The roster’s provenance and any role in conducting attacks remain unverified in the public material reviewed here. <a href="https://www.idf.il/en/mini-sites/israel-hamas-war-gaza/articles-israel-hamas-war-gaza/distributions-swords-of-iron-war-gaza/southern-gaza/130525-hamas-terrorists-in-the-nasser-hospital-in-khan-yunis/" target="_blank" rel="noopener noreferrer">IDF strike statement</a> · <a href="https://www.idf.il/en/mini-sites/idf-press-releases-israel-at-war/may-25-pr/exclusive-intelligence-uncovered/" target="_blank" rel="noopener noreferrer">IDF roster release</a> · <a href="https://jewishcurrents.org/israels-war-on-journalists" target="_blank" rel="noopener noreferrer">Aslih’s firsthand interview</a></p>
+          </div>
+        </details>
+
+        <details id="anas-al-sharif" class="infra-entry infra-case">
+          <summary>
+            <strong>Anas al-Sharif and five colleagues · Al-Shifa press tent</strong>
+            <span>Israel confirmed targeting al-Sharif. Independent reviewers found the public records insufficient to establish his alleged combat role.</span>
+          </summary>
+          <div class="infra-entry-body">
+            <h4>Deaths and work</h4>
+            <p>On August 10, 2025, an Israeli strike hit a press tent outside Al-Shifa Hospital. CPJ recorded six media workers and journalists killed, including al-Sharif, Mohammed Qreiqeh, Ibrahim Zaher, Mohammed Noufal, Moamen Aliwa, and Mohammad al-Khaldi. It later reclassified Noufal’s role as a media worker. <a href="https://cpj.org/2025/08/israel-kills-al-jazeera-journalists-in-targeted-gaza-city-airstrike/" target="_blank" rel="noopener noreferrer">CPJ incident records</a> · <a href="https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Individuals%20reclassified%20after%20new%20research" target="_blank" rel="noopener noreferrer">CPJ role revisions</a></p>
+            <h4>Military evidence</h4>
+            <p>The IDF said al-Sharif led a Hamas cell and advanced rocket attacks, citing documents it described as training, personnel and pay records. Israel published excerpts and other images, and Al Jazeera denied the allegation. Free Press Unlimited examined the documents, their provenance, and photos with Hamas officials. It found the public material insufficient to establish a combat role at the time of the strike. CPJ retained al-Sharif in its database after its review. <a href="https://embassies.gov.il/multilateral-organizations-france/en/news/idf-eliminates-hamas-terrorist-masquerading-al-jazeera-journalist-gaza-city-august-10-2025" target="_blank" rel="noopener noreferrer">Israeli strike statement</a> · <a href="https://www.idf.il/en/mini-sites/the-press-files/anas-jamal-mahmoud-al-sharif/" target="_blank" rel="noopener noreferrer">IDF dossier</a> · <a href="https://www.freepressunlimited.org/en/from-tagging-to-targeting" target="_blank" rel="noopener noreferrer">Free Press Unlimited investigation</a> · <a href="https://cpj.org/data/people/anas-al-sharif/" target="_blank" rel="noopener noreferrer">CPJ individual record</a></p>
+          </div>
+        </details>
+
+        <details id="hossam-shabat" class="infra-entry infra-case">
+          <summary>
+            <strong>Hossam Shabat · Beit Lahia</strong>
+            <span>The IDF alleged a combat role and released a document excerpt. The claimed duties and their timing remain unverified.</span>
+          </summary>
+          <div class="infra-entry-body">
+            <h4>Death and military evidence</h4>
+            <p>Shabat was a correspondent for Al Jazeera Mubasher. An Israeli strike hit his car near the Indonesian Hospital on March 24, 2025. The IDF accused him of being a Hamas sniper after the strike. Its later Press Files profile lists an anti-tank role. Shabat had denied Hamas membership in an interview with CPJ. Free Press Unlimited reviewed the published documents and allegations and found insufficient evidence for direct participation or a continuing combat role at the time of the strike. <a href="https://cpj.org/data/people/hossam-shabat/" target="_blank" rel="noopener noreferrer">CPJ case record</a> · <a href="https://www.idf.il/en/mini-sites/the-press-files/hossam-basel-abdel-karim-shabat/" target="_blank" rel="noopener noreferrer">IDF dossier</a> · <a href="https://www.freepressunlimited.org/en/from-tagging-to-targeting" target="_blank" rel="noopener noreferrer">Free Press Unlimited investigation</a></p>
+          </div>
+        </details>
+
+        <details id="roshdi-al-sarraj" class="infra-entry infra-case">
+          <summary>
+            <strong>Roshdi Al Sarraj · Gaza City</strong>
+            <span>Israel published an excerpt alleging past Hamas military service. ABC and CPJ could not verify the alleged combat role.</span>
+          </summary>
+          <div class="infra-entry-body">
+            <h4>Death and military evidence</h4>
+            <p>ABC confirmed it had contracted Al Sarraj for news footage and reported that he died in an Israeli airstrike on October 22, 2023. The IDF's public dossier now includes a heavily redacted record that it says shows Hamas military service beginning in 2011 and a promotion in 2018. ABC reported in November 2026 that it had requested supporting records and that CPJ had found no evidence of a combat role in its own review. The excerpt is a specific claim of military service. Its authenticity and whether the alleged role continued into 2023 remain unresolved. <a href="https://www.idf.il/en/mini-sites/the-press-files/rushdi-yahya-rushdi-al-sarraj/" target="_blank" rel="noopener noreferrer">IDF dossier and document excerpt</a> · <a href="https://www.abc.net.au/news/2026-11-21/idf-gives-abc-no-evidence-palestinian-journalist-was-hamas/107407710" target="_blank" rel="noopener noreferrer">ABC follow-up and CPJ response</a></p>
+          </div>
+        </details>
+
+        <details id="nasser-august-2025" class="infra-entry infra-case">
+          <summary>
+            <strong>Hussam al-Masri, Mariam Dagga and colleagues · Nasser Hospital</strong>
+            <span>Reuters footage and AP photographs document press use of the camera position that Israel said it struck for suspected Hamas surveillance.</span>
+          </summary>
+          <div class="infra-entry-body">
+            <h4>Deaths and work</h4>
+            <p>On August 25, 2025, Israeli fire hit an exterior stairwell used for live news coverage. Reuters cameraman Hussam al-Masri died in the first strike. Subsequent fire hit the area after journalists and rescuers arrived. Among the five journalists killed were al-Masri, Mariam Abu Dagga, Mohammed Salama, Moaz Abu Taha, and Ahmad Abu Aziz. AP’s later reporting put the overall toll at 22. <a href="https://apnews.com/article/75e79272f3acc37fa8acb653e45d564c" target="_blank" rel="noopener noreferrer">AP reconstruction</a> · <a href="https://today.lorientlejour.com/article/1479050/visual-evidence-upends-israels-official-story-for-deadly-attack-on-nasser-hospital.html" target="_blank" rel="noopener noreferrer">Reuters visual investigation</a></p>
+            <h4>Camera and Israeli inquiry</h4>
+            <p>The IDF’s preliminary inquiry said soldiers struck a camera they attributed to Hamas and suspected was being used to monitor troops. It also said six of the people killed were militants. Reuters traced the camera position to al-Masri’s live broadcasts, including the feed that stopped during the first strike. AP obtained photographs placing him and his camera there before the attack. The published findings support news use of the camera and leave the IDF’s alleged military use unverified. AP reported in November 2026 that Israel had yet to provide details or a timeline for the full inquiry. <a href="https://www.idf.il/%D7%90%D7%AA%D7%A8%D7%99-%D7%99%D7%97%D7%99%D7%93%D7%95%D7%AA/%D7%99%D7%95%D7%9E%D7%9F-%D7%94%D7%9E%D7%9C%D7%97%D7%9E%D7%94/%D7%9B%D7%9C-%D7%94%D7%9B%D7%AA%D7%91%D7%95%D7%AA/%D7%94%D7%A4%D7%A6%D7%95%D7%AA/%D7%AA%D7%97%D7%A7%D7%99%D7%A8-%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%99-%D7%91%D7%A0%D7%95%D7%A9%D7%90-%D7%94%D7%95%D7%A6%D7%92-%D7%9C%D7%A8%D7%9E%D7%98%D7%9B-%D7%9C-%D7%94%D7%A1%D7%99%D7%9B%D7%95%D7%9D/" target="_blank" rel="noopener noreferrer">IDF preliminary inquiry</a> · <a href="https://apnews.com/article/cd6723eb7f6f416cac87266805526b3c" target="_blank" rel="noopener noreferrer">AP November 2026 follow-up</a> · <a href="hospital-review.html#nasser">Nasser hospital review</a></p>
+          </div>
+        </details>
+
+        <details id="october-7-journalists" class="infra-entry infra-case">
+          <summary>
+            <strong>Roee Idan and Yaniv Zohar · October 7 attacks</strong>
+            <span>Hamas killed both Israeli journalists. The public records document different circumstances for their work that morning.</span>
+          </summary>
+          <div class="infra-entry-body">
+            <h4>Roee Idan · Kfar Aza</h4>
+            <p>Ynet published footage and photographs its photographer took as the attackers entered. CPJ documented that he was later shot near his home. The footage verifies that he reported on the attack. The available sources do not establish why the gunman shot him. <a href="https://www.ynetnews.com/magazine/article/sj8egjv46" target="_blank" rel="noopener noreferrer">Ynet’s footage and account</a> · <a href="https://cpj.org/data/people/roee-idan/" target="_blank" rel="noopener noreferrer">CPJ case record</a></p>
+            <h4>Yaniv Zohar · Nahal Oz</h4>
+            <p>CPJ confirmed Zohar worked as a photographer and cameraman for Israel Hayom and was killed during the Hamas attack on Nahal Oz. His editor told CPJ that Zohar intended to leave his home to cover the attack but was unable to get out. The available record establishes his profession and who carried out the attack. An intent to kill him because of his work remains unverified. <a href="https://cpj.org/data/people/yaniv-zohar/" target="_blank" rel="noopener noreferrer">CPJ case record and editor interview</a></p>
+          </div>
+        </details>
+      </section>
+
+      <section id="journalist-counts" class="infra-section" aria-labelledby="journalist-counts-title">
+        <h2 id="journalist-counts-title">Casualty list revisions</h2>
+        <p>In September 2026, the Committee to Protect Journalists (CPJ) reported reviewing 229 deaths. It removed 22 entries, reinstated six, and reclassified 12. Its published correction list gives 19 removals for engagement in combat and three because the people were outside its journalist and media-worker criteria. The external audit assessed CPJ’s application of its methodology to the removals and reinstatements. <a href="https://cpj.org/2026/09/cpj-completes-review-of-journalists-killed-in-israel-and-the-occupied-palestinian-territory/" target="_blank" rel="noopener noreferrer">CPJ review and audit summary</a> · <a href="https://cpj.org/2023/10/journalist-casualties-in-the-israel-gaza-war/#:~:text=Clarifications%20and%20corrections" target="_blank" rel="noopener noreferrer">CPJ correction list</a></p>
+        <p>In October 2026, the IDF published 170 names it said were armed-group operatives who had been identified as journalists. The files vary by case. Some name military duties or provide documents, while others give an affiliation without enough public material to verify it. Separately, the Amit Institute classified 157 of 266 people as operatives or affiliated. Its method counted work at an organization’s media outlet as affiliation. Both lists provide names and evidence to check case by case. A verified conflict-wide count of combat roles remains open. <a href="https://www.idf.il/en/mini-sites/the-press-files/" target="_blank" rel="noopener noreferrer">IDF Press Files</a> · <a href="https://www.terrorism-info.org.il/app/uploads/2025/12/172_25_E.pdf#page=6" target="_blank" rel="noopener noreferrer">Amit Institute methodology</a></p>
+      </section>
+
+      <section class="infra-section" aria-labelledby="journalist-status-title">
+        <h2 id="journalist-status-title">Civilian status and combat roles</h2>
+        <p>Journalists receive civilian protection under international humanitarian law. Under the ICRC’s approach, a person with a continuing combat role in an organized armed group falls outside the civilian category for the duration of that role. A civilian directly participating in a specific act loses protection against direct attack for the duration of that participation. Political advocacy, employment by an affiliated outlet, and propaganda on their own leave civilian protection in place. The lawfulness of an attack requires a separate assessment, including protections for people who are out of combat. <a href="https://www.icrc.org/en/article/international-humanitarian-law-protect-journalists-armed-conflict" target="_blank" rel="noopener noreferrer">ICRC guidance on journalists</a> · <a href="https://www.icrc.org/sites/default/files/external/doc/en/assets/files/other/direct-participation-guidance-2009-icrc.pdf" target="_blank" rel="noopener noreferrer">ICRC guidance on participation in hostilities</a></p>
+      </section>
+    </article>
+  </main>
+  <footer class="explorer-footer">
+  <div class="explorer-footer-inner">
+    <span class="explorer-footer-name">Meridian</span>
+    <span class="explorer-footer-publisher">Eleven Global</span>
+    <a class="meridian-data-link" href="https://github.com/elevenglobal/meridian" target="_blank" rel="noopener noreferrer"><span class="meridian-data-icon"><img src="assets/github-mark.png" width="2288" height="2288" alt=""></span>Data on GitHub</a>
+  </div>
+</footer>
+  <script>
+    function openCaseFromLink() {
+      const target = document.getElementById(location.hash.slice(1));
+      if (target instanceof HTMLDetailsElement) target.open = true;
+    }
+
+    openCaseFromLink();
+    window.addEventListener('hashchange', openCaseFromLink);
+  </script>
+</body>
+</html>
