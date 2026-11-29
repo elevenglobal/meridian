@@ -486,6 +486,50 @@ a:focus-visible { outline: 2px solid var(--accent2); outline-offset: 4px; }
   padding-top: 8px;
 }
 
+.evacuation-incidents {
+  padding-inline-start: 1.25em;
+}
+
+.evacuation-incidents > li + li {
+  margin-block-start: 12px;
+}
+
+.child-records {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.child-records > li {
+  padding-block: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.child-record-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.child-record-sources > summary {
+  width: fit-content;
+  color: var(--accent2);
+  cursor: pointer;
+}
+
+@media (max-width: 680px) {
+  .evacuation-incidents > li > strong:first-child {
+    display: block;
+    margin-bottom: 3px;
+  }
+
+  .child-records > li {
+    padding-block: 12px;
+  }
+}
+
 .infra-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 435px), 1fr));

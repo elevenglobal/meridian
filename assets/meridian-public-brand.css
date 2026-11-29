@@ -3,6 +3,10 @@
   text-underline-offset: 3px;
 }
 
+.registry-back {
+  white-space: nowrap;
+}
+
 .meridian-brand {
   color: var(--ink, #f0f0f0);
   display: inline-flex;
