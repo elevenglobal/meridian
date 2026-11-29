@@ -1,7 +1,7 @@
 {
   "product": "Meridian Public Explorer",
   "publisher": "Eleven Global",
-  "generated_at": "2026-11-29T23:34:48.220179+00:00",
+  "generated_at": "2026-11-29T23:49:15.995204+00:00",
   "research_cutoff": "2026-11-23",
   "approved_findings": 0,
   "findings_sha256": "9d0f2143c61cfbb6c0cf0425ce8b447811a32d48ec37333ba8b3700218631b36",
@@ -19,6 +19,6 @@
       "unresolved": 91
     },
     "research_date": "2026-11-29",
-    "sha256": "537eefd9d49acb3a09eb98dd0b14b4cd4c6ebb9567529599de47c7fead0958d4"
+    "sha256": "3113c8a880636fbfc0a58fb734de117e17996e4da4a53afcda49d042f248173f"
   }
 }

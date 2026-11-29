@@ -189,7 +189,7 @@
         "Assessment": "The day-of Palestinian Information Center report and journalist Abdallah al-Attar placed the death near the UN agency warehouses in Rafah. The memorial gives the family home in Al-Nasr, Rafah, as the strike site. Anadolu documents a Khan Younis funeral and describes the family’s move. The available records do not establish that the child was killed after reaching Khan Younis or deliberately targeted.",
         "Incident evidence": "The day-of Palestinian Information Center report and journalist Abdallah al-Attar placed the death near the UN agency warehouses in Rafah. The memorial gives the family home in Al-Nasr, Rafah, as the strike site. Anadolu documents a Khan Younis funeral and describes the family’s move. The available records do not establish that the child was killed after reaching Khan Younis or deliberately targeted.",
         "Israeli response and investigation": "The IDF publicly described the Tel al-Sultan operation and encirclement. A case-specific response or investigation addressing Mira’s death has yet to be located.",
-        "Advance warning": "The IDF posted a March 23 map on X at about 9:31 a.m. local for Tal al-Sultan and surrounding western Rafah areas. Available accounts place the death near UN agency warehouses or in Al-Nasr and give no settled strike time. The applicable location, sequence and household receipt remain unverified.",
+        "Advance warning": "The IDF posted a March 23 evacuation map on X at about 8:32 a.m. Gaza time for Tal al-Sultan and surrounding western Rafah areas. An afternoon report placed the death near UN agency warehouses, while another account placed it in Al-Nasr. The time of the first report does not establish the time of impact. Coverage, sequence and household receipt remain unverified.",
         "Conduct evidence": "Accounts describe family displacement during the Rafah operation and report that relatives were injured in the same incident. The precise family movements and time available to leave remain open.",
         "Evidence still needed": "Obtain a witness or intake record with a time and location, and check whether the notice applied to that site before the strike."
       },
@@ -946,11 +946,11 @@
           "url": "https://gis.unicef.org/server/rest/services/Map_MIL2/MapServer/19"
         },
         {
-          "label": "June 30 order and map",
+          "label": "Original June 30 Gaza City and North Gaza notice and map",
           "url": "https://gazamaps.com/displacement/125"
         },
         {
-          "label": "July 2 order and map",
+          "label": "Original July 2 North Gaza notice and map",
           "url": "https://gazamaps.com/displacement/127"
         },
         {
@@ -2214,7 +2214,7 @@
         "Assessment": "Safa’s own video records farewell proceedings and identifies the same 13-year-old, with an additional patronymic in its spelling. It places the shooting east of Khan Younis in Bani Suheila. Individual IDF notice receipt remains unverified.",
         "Incident evidence": "AP reports that the boy was shot and received at Nasser. Safa independently filmed the family farewell and names him. The leaflet distribution in Bani Suheila occurred before the fatal incident, but the exact firing point remains unresolved.",
         "Israeli response and investigation": "The IDF confirmed distributing leaflets and described them as warnings against crossing the ceasefire line. Reuters reported wording directing immediate evacuation. The reviewed response concerns the leaflets. A public Israeli investigation naming the boy was not located.",
-        "Advance warning": "January 19 leaflets were distributed to part of Bani Suheila, and Reuters interviewed residents who described receiving them. The military described them as instructions about staying west of the ceasefire line. The shooting site for this child, its overlap with the leaflet area and receipt by the family remain unverified.",
+        "Advance warning": "Residents of Bani Suheila told Reuters that January 19 leaflets were dropped on Al-Regeb tent encampments. The military characterized the leaflets as a warning against crossing the ceasefire line. The reports do not establish the child’s shooting site within the leaflet area or show that his family received one.",
         "Conduct evidence": "No retrieved source describes a parent or armed group ordering the boy into the area after warning or preventing his departure. The geography and timing are necessary before assessing what he or others could reasonably do.",
         "Evidence still needed": "Compare the original leaflet coverage with a verified shooting location and seek household testimony and the military response to the death."
       },
@@ -2888,7 +2888,7 @@
         "Assessment": "Getty’s wording appears to attach more than 50 deaths to the school strike. WAFA quotes hospital sources on seven deaths and dozens of injuries at the school. Multiple attacks took place in Gaza that day. The caption may combine territory-wide and school-specific counts. OCHA reported 20 deaths in its later account of the Ash Shati school strike. The seven-death figure was an early hospital count.",
         "Incident evidence": "WAFA published an early hospital count of seven after a strike on the school. OCHA later recorded 20 deaths. The Getty wording can attach a much larger count to the school while multiple incidents occurred across Gaza that day.",
         "Israeli response and investigation": "The published records checked did not establish an Israeli statement or investigation naming this particular July 6 school strike. The school name appears in records for other attacks, so an official response needs a date and site match.",
-        "Advance warning": "WAFA places the July 6 school strike in Al-Shati. The July 6 order was an IDF public post for parts of Khan Younis. The June 29 Gaza City map covered named blocks, with no verified match here to the school. Receipt by shelter occupants is unverified.",
+        "Advance warning": "PCHR places the July 6 school strike at about 2:15 p.m. The geolocated school site falls in block 770, which does not appear in the archived IDF maps from March 18 through July 6. The July 6 map posted on X covered parts of Khan Younis. Direct delivery of a warning to shelter occupants remains unverified.",
         "Conduct evidence": "The site is identified as a displacement shelter. The available source accounts do not establish that a particular party directed children into the site after a warning or prevented departure.",
         "Evidence still needed": "Match the timestamp of the shelter attack to an official event record and corroborate the school casualty list and any prior notices."
       },
@@ -2906,8 +2906,32 @@
           "url": "https://gazamaps.com/displacement/124"
         },
         {
+          "label": "Original June 30 Gaza City and North Gaza notice and map",
+          "url": "https://gazamaps.com/displacement/125"
+        },
+        {
+          "label": "Original July 2 North Gaza notice and map",
+          "url": "https://gazamaps.com/displacement/127"
+        },
+        {
+          "label": "UNICEF map layer of Gaza’s numbered blocks",
+          "url": "https://gis.unicef.org/server/rest/services/Map_MIL2/MapServer/19"
+        },
+        {
           "label": "Original July 6 Khan Younis notice",
           "url": "https://gazamaps.com/displacement/129"
+        },
+        {
+          "label": "OSINT investigation locating Abu Asi School from 2023 footage",
+          "url": "https://paxmemoria.org/investigations/finding-gazas-refugee-schools-under-fire-en/"
+        },
+        {
+          "label": "PCHR field report on the July 6 school strike",
+          "url": "https://pchrgaza.org/israel-besieges-2-3-million-palestinians-in-less-than-15-of-gaza-amid-escalating-starvation-and-mass-killings/"
+        },
+        {
+          "label": "Archive of Israeli evacuation maps",
+          "url": "https://gazamaps.com/gaza"
         },
         {
           "label": "Getty catalogue reference",
@@ -3374,7 +3398,7 @@
         "Assessment": "Al-Shifa told WAFA four people, including an infant, died after a strike near Carrefour Mall in Tal al-Hawa. AP separately reported multiple impacts. This supports the hospital and civilian-casualty context of the general mourning sequence, with the pictured funeral group still unmatched. The vehicle and tent claims need their own impact and casualty records.",
         "Incident evidence": "Al-Shifa told WAFA four people, including an infant, died after a strike near Carrefour Mall in Tal al-Hawa. AP separately reported multiple impacts. This supports the hospital and civilian-casualty context of the general mourning sequence, with the pictured funeral group still unmatched. The vehicle and tent claims need their own impact and casualty records.",
         "Israeli response and investigation": "The IDF’s July 8 briefing documents the broader operations. It does not provide an attributable inquiry or target account for the photographed vehicle or specific tent.",
-        "Advance warning": "The July 4, 6 and 8 IDF posts on X covered parts of Khan Younis. WAFA records a separate July 8 fatal impact near Carrefour Mall in Tal al-Hawa, Gaza City. The June 29 Gaza City map covered specific blocks, and neither coverage of a verified impact site nor the pictured group's link to it is established.",
+        "Advance warning": "The July 4, 6 and 8 IDF posts on X covered parts of Khan Younis. WAFA records a separate July 8 fatal impact near Carrefour Mall in Tal al-Hawa, Gaza City. The June 29, June 30 and July 2 Gaza City maps name selected blocks. The mall-area impact’s block and its connection to the pictured group remain unverified.",
         "Conduct evidence": "The vehicle sequence describes children looking at damage afterward. It supplies no evidence they were inside the vehicle at impact. The separate photographs leave the original locations of the mourners unresolved.",
         "Evidence still needed": "Match the general funeral subjects to a dated Al-Shifa intake rather than assuming the pictured group came from the house, vehicle or tent."
       },
@@ -3400,6 +3424,14 @@
           "url": "https://gazamaps.com/displacement/124"
         },
         {
+          "label": "Original June 30 Gaza City and North Gaza notice and map",
+          "url": "https://gazamaps.com/displacement/125"
+        },
+        {
+          "label": "Original July 2 North Gaza notice and map",
+          "url": "https://gazamaps.com/displacement/127"
+        },
+        {
           "label": "Getty catalogue reference",
           "url": "https://www.gettyimages.com.mx/detail/fotograf%C3%ADa-de-noticias/relatives-of-the-palestinians-who-lost-their-fotograf%C3%ADa-de-noticias/2223449436"
         }
@@ -3417,7 +3449,7 @@
         "Assessment": "July 8 field reporting distinguishes a Tal al-Hawa house strike and several other events. Separately searchable reports on attacks on vehicles near Al-Shifa concern other dates. There is no uniquely matching vehicle, location or injury record for this sequence. The presence of children looking at the vehicle afterward does not place them inside at impact.",
         "Incident evidence": "July 8 field reporting distinguishes a Tal al-Hawa house strike and several other events. Separately searchable reports on attacks on vehicles near Al-Shifa concern other dates. There is no uniquely matching vehicle, location or injury record for this sequence. The presence of children looking at the vehicle afterward does not place them inside at impact.",
         "Israeli response and investigation": "The IDF’s July 8 briefing documents the broader operations. It does not provide an attributable inquiry or target account for the photographed vehicle or specific tent.",
-        "Advance warning": "The July 4, 6 and 8 IDF posts on X covered parts of Khan Younis. The earlier June 29 Gaza City map named selected blocks, but the vehicle strike's site and date remain unverified. No notice can be matched to the scene.",
+        "Advance warning": "The July 4, 6 and 8 IDF maps posted on X covered parts of Khan Younis. The June 29, June 30 and July 2 Gaza City maps name selected blocks, but the vehicle strike's site and date remain unverified. No notice can be matched to the scene.",
         "Conduct evidence": "The vehicle sequence describes children looking at damage afterward. It supplies no evidence they were inside the vehicle at impact. The separate photographs leave the original locations of the mourners unresolved.",
         "Evidence still needed": "Identify the vehicle and location through distinctive landmarks and find dated incident or hospital records before assigning casualties."
       },
@@ -3445,6 +3477,14 @@
         {
           "label": "Original June 29 Gaza City and North Gaza notice and map",
           "url": "https://gazamaps.com/displacement/124"
+        },
+        {
+          "label": "Original June 30 Gaza City and North Gaza notice and map",
+          "url": "https://gazamaps.com/displacement/125"
+        },
+        {
+          "label": "Original July 2 North Gaza notice and map",
+          "url": "https://gazamaps.com/displacement/127"
         },
         {
           "label": "Getty catalogue reference",
@@ -5449,7 +5489,7 @@
         "Assessment": "A contemporaneous April 6 local account reports two killed in an early strike on a Zeitoun house. It concerns the right neighborhood and date, without matching the anonymous child or the transfer to Al-Ahli.",
         "Incident evidence": "A contemporaneous April 6 local account reports two killed in an early strike on a Zeitoun house. It concerns the right neighborhood and date, without matching the anonymous child or the transfer to Al-Ahli.",
         "Israeli response and investigation": "OCHA confirms the Israeli military's April 3 displacement order for part of Zeitoun and Tel el-Hawa. No strike-specific military account was matched to the child.",
-        "Advance warning": "The IDF posted an April 3 order on X for a mapped part of eastern Gaza City that included eastern Zeitoun. The April 6 local account describes a house in Zeitoun without establishing it was within that section or identifying the pictured child as a casualty of the strike.",
+        "Advance warning": "Two April 3 IDF maps posted on X included sections of Zeitoun, one in the east and one in the west. The April 6 local account places a house in Zeitoun without identifying its block or confirming that the pictured child was killed at that house.",
         "Conduct evidence": "The reviewed sources do not establish that any caregiver or armed group directed the pictured people into danger.",
         "Evidence still needed": "Identify the child and street, then test whether the attack involved the reported house and whether the exact location lay inside the order."
       },
@@ -5473,6 +5513,10 @@
         {
           "label": "Original April 3 eastern Gaza City notice and map",
           "url": "https://gazamaps.com/displacement/87"
+        },
+        {
+          "label": "Original April 3 evening notice and map",
+          "url": "https://gazamaps.com/displacement/88"
         },
         {
           "label": "Getty catalogue reference",
@@ -5730,7 +5774,7 @@
         "Assessment": "WAFA reports a mother and a child killed by artillery in Shujaiyya on April 7. That is a close candidate for the separate morgue series. Nearby early April reports document other child casualties on different dates and do not identify the child in the caption.",
         "Incident evidence": "WAFA reports a mother and a child killed by artillery in Shujaiyya on April 7. That is a close candidate for the separate morgue series. Nearby early April reports document other child casualties on different dates and do not identify the child in the caption.",
         "Israeli response and investigation": "The military announced a wider operation in Shujaiyya. No response or investigation names the April 7 victim or matches this shelling.",
-        "Advance warning": "On April 3 the IDF posted a map on X ordering evacuation in part of eastern Gaza City, including Shujaiyya. WAFA's April 7 report names Shujaiyya for the candidate shelling. The impact point within the mapped area and the link to the photographed child remain unverified.",
+        "Advance warning": "The April 3 morning map on X covered part of Shujaiyya and directed people west. WAFA names Shujaiyya for the April 7 shelling but gives no impact point for comparison with the order. The pictured child’s link to that shelling remains unverified.",
         "Conduct evidence": "The case records document an apparent child fatality and neighborhood displacement. They do not establish who directed the child’s movements before the shelling.",
         "Evidence still needed": "Match the morgue intake to a named child and a specific impact address before assigning the area order."
       },
@@ -6016,7 +6060,7 @@
         "Assessment": "Independent field reporting and an IDF operation statement establish April 4 attacks in Shujaiyya. The New Arab's medical interview documents the intake at Al-Ahli. Other contemporary reporting traces Al-Ahli transfers to the separate April 3 Dar al-Arqam school strike in Al-Tuffah. The available public record does not tie the injured people in the Getty April 4 captions to a Shujaiyya strike.",
         "Incident evidence": "Independent field reporting and an IDF operation statement establish April 4 attacks in Shujaiyya. The New Arab's medical interview documents the intake at Al-Ahli. Other contemporary reporting traces Al-Ahli transfers to the separate April 3 Dar al-Arqam school strike in Al-Tuffah. The available public record does not tie the injured people in the Getty April 4 captions to a Shujaiyya strike.",
         "Israeli response and investigation": "The IDF stated it began ground operations to expand its security zone. Reports describe a claimed Hamas command post, yet no case-specific Israeli account identifies the source of injuries for the people shown.",
-        "Advance warning": "The April 3 map posted on X included parts of Shujaiyya and preceded April 4 attacks there. Independent reports also describe Al-Ahli taking patients from a separate attack. The photographed patients' injury sites and their inclusion in the order remain unverified.",
+        "Advance warning": "The April 3 morning order posted on X covered parts of Shujaiyya before the April 4 attacks there. AP documented Al-Ahli receiving patients from a separate April 3 school strike in Al-Tuffah. The hospital series does not identify where the pictured people were injured.",
         "Conduct evidence": "The reviewed sources do not establish that any caregiver or armed group directed the pictured people into danger.",
         "Evidence still needed": "Identify the specific Shujaiyya site and medical intake for each pictured patient if a household-level notice finding is needed."
       },
@@ -6978,7 +7022,7 @@
         "Assessment": "Al Jazeera reports an August 28 Nuseirat attack and MSF verifies Al-Aqsa continued operating amid regional displacement. OCHA reports a separate August 29 strike in western Nuseirat that also killed children; that case postdates the caption. The reporting does not match a specific injury to the August 28 hospital-arrival photographs.",
         "Incident evidence": "Al Jazeera reports an August 28 Nuseirat attack and MSF verifies Al-Aqsa continued operating amid regional displacement. OCHA reports a separate August 29 strike in western Nuseirat that also killed children; that case postdates the caption. The reporting does not match a specific injury to the August 28 hospital-arrival photographs.",
         "Israeli response and investigation": "No Israeli response or investigation was identified for the precise strike responsible for these injuries.",
-        "Advance warning": "OCHA and MSF place the August 25 order in areas near Al-Aqsa Hospital in Deir al-Balah. The pictured casualties may have been injured in Nuseirat. Neither that order nor other August notices could be matched to their impact site. Household delivery is unverified.",
+        "Advance warning": "The IDF posted an August 25 map on X naming block 128.2 near Al-Aqsa Hospital in Deir al-Balah. OCHA and MSF document departures from the hospital following the nearby order. The pictured casualties may have been injured in Nuseirat, and their impact site remains unverified.",
         "Conduct evidence": "The reviewed sources do not establish that a caregiver or armed group directed anyone pictured into danger.",
         "Evidence still needed": "Identify the Nuseirat impact address and a child’s intake or an independent companion frame tied to the strike."
       },
@@ -6998,6 +7042,10 @@
         {
           "label": "OCHA chronology distinguishing an August 29 Nuseirat strike",
           "url": "https://www.ochaopt.org/content/humanitarian-situation-update-212-gaza-strip"
+        },
+        {
+          "label": "Original August 25 IDF map",
+          "url": "https://gazamaps.com/displacement/39"
         },
         {
           "label": "Getty catalogue reference",
@@ -8832,7 +8880,7 @@
         "Assessment": "OCHA and Al Mezan record separate March 1–2 attacks in northern Gaza. Contemporary reporting and AFP descriptions counted at different times. No public source links six named people from an individual strike to the Beit Lahia morgue frame.",
         "Incident evidence": "OCHA and Al Mezan record separate March 1–2 attacks in northern Gaza. Contemporary reporting and AFP descriptions counted at different times. No public source links six named people from an individual strike to the Beit Lahia morgue frame.",
         "Israeli response and investigation": "Contemporaneous reporting describes the Israeli operation, Palestinian rocket fire and separate strike claims, without an official account for the identified persons in the frame.",
-        "Advance warning": "Al Mezan records a February 29 leaflet drop north of Beit Lahia and east of Beit Hanoun. It preceded the March photographs, whose morgue dateline leaves the timing and location of the pictured casualties' strikes unverified.",
+        "Advance warning": "Al Mezan records aircraft dropping leaflets north of Beit Lahia and east of Beit Hanoun on February 29, warning of attacks on suspected launch and weapons sites. The March morgue photos do not establish when or where the people pictured were killed.",
         "Conduct evidence": "The records reviewed provide no case-specific evidence that a caregiver or armed group directed a child into danger.",
         "Evidence still needed": "Obtain names and origins for the six bodies, then compare precise impact locations to the leaflet area."
       },
@@ -8871,7 +8919,7 @@
         "Assessment": "The three AFP captions identify Hasan Safi and describe his relatives at the morgue on March 2. Al Mezan identifies 25-year-old Hassan Rashad Safy among residents killed during March 1 fighting in northern Gaza. The name, timing and area support the match to the March 2 mourning scene.",
         "Incident evidence": "Al Mezan’s investigation lists Hassan Rashad Safy, 25, among those killed on March 1. The name, area and chronology support the match to AFP’s March 2 Beit Lahia morgue sequence. The exact shooting or impact that caused his death needs a more specific match.",
         "Israeli response and investigation": "The reviewed military and field sources establish the broader operation. No public Israeli disposition tied to Hassan’s death was identified.",
-        "Advance warning": "Al Mezan records a February 29 leaflet drop north of Beit Lahia and east of Beit Hanoun. Its incident records and the Getty morgue caption leave the fatal impact's inclusion within those two areas unverified. No source shows that the family received a leaflet.",
+        "Advance warning": "Al Mezan records aircraft dropping leaflets on February 29 around 2:40 p.m. north of Beit Lahia and east of Beit Hanoun. The leaflets warned of attacks on suspected launch and weapons sites. Al Mezan records Hasan Safi among people killed inside homes during the eastern Jabalia incursion without identifying his house or linking it to the leaflet areas.",
         "Conduct evidence": "The photographs document an adult’s death and mourning. The sources do not reconstruct what Hassan was doing when attacked.",
         "Evidence still needed": "Locate Hassan’s exact injury site and time and compare them to the original leaflet wording, distribution area and available travel routes."
       },
@@ -10050,7 +10098,7 @@
         "Assessment": "Getty listings 84134562 and 84134620 use a female pronoun for three-year-old Sedqi al-Absi. PCHR and Amnesty identify three brothers killed in the Rafah home strike, including Sedqi. The two group captions, 84134606 and 84134622, identify the same three siblings but give ages of six and five for Mahmood and Ahmad. Amnesty gives 14 and 12 for Muhammad and Ahmad. The sources support the identification of Sedqi and the family, with ages of his brothers unresolved.",
         "Incident evidence": "PCHR, Amnesty and Human Rights Watch identify three boys killed in the home strike, including Sedqi. Human Rights Watch distinguishes it from a separate impact on a Hamas commander’s home. The catalog differs on pronouns and some ages.",
         "Israeli response and investigation": "The available case sources do not establish a public Israeli response or military disposition specific to the Al-Absi impact. Accounts of another attack in the same area do not resolve responsibility or targeting for this home.",
-        "Advance warning": "The UN records a December 29 leaflet drop in Rafah, where the family home was hit early that day. The sources give no verified time for the leaflet drop relative to the strike. PCHR's family account reports no warning to the household.",
+        "Advance warning": "Defence for Children International places the strike shortly after 1 a.m. on December 29 in Rafah’s Yebna camp. The UN records a December 29 leaflet drop in Rafah without a verified time for comparison. Israel also reported telephone warnings during those days. The available call figures do not identify the household, and PCHR records the family’s account of no warning.",
         "Conduct evidence": "Field and family accounts describe children at home. No source reviewed identifies a party directing the boys there after warning or preventing them from leaving.",
         "Evidence still needed": "Match the two impacts against military and witness records, reconcile the siblings’ ages, and establish whether the leaflet distribution preceded the actual strike."
       },
@@ -10074,6 +10122,10 @@
         {
           "label": "Human Rights Watch family testimony on separate Rafah impacts",
           "url": "https://www.hrw.org/news/2008/12/30/israel/gaza-civilians-must-not-be-targets"
+        },
+        {
+          "label": "Defence for Children International submission on the Al-Absi strike time and location",
+          "url": "https://digitallibrary.un.org/record/645994/files/A_HRC_S-9_NGO_8-EN.pdf?register_download=0"
         },
         {
           "label": "Getty catalogue reference",
@@ -10197,7 +10249,7 @@
         "Assessment": "Getty's caption describes a strike in Nuseirat and places the Al-Awda Hospital morgue in Gaza City. The UN locates the Nuseirat Al-Awda facility in central Gaza. AP reported child deaths in Nuseirat strikes that day, citing a different receiving hospital for the cases it reported. Seven companion listings repeat the Gaza City label for the Al-Awda aftermath of a Nuseirat strike. The cited UN source places the Nuseirat facility in central Gaza.",
         "Incident evidence": "The UN locates Al-Awda’s Nuseirat facility in central Gaza. AP independently reported Nuseirat child casualties that date, but cited a different receiving hospital for the cases it described. Getty’s location wording conflicts with the likely facility and the specific victims remain unmatched.",
         "Israeli response and investigation": "No Israeli statement or investigation can be tied to the photographed people until the source strike and receiving facility are corroborated.",
-        "Advance warning": "The IDF posted a map on X late April 6 covering parts of Nuseirat and Az-Zawayda. The location of the April 30 impact described by the caption is unidentified. The morgue location cannot establish coverage. Delivery to these people is unverified.",
+        "Advance warning": "The IDF posted an evacuation map on X at about 10:20 p.m. on April 6 for blocks 2332–2336 in parts of Nuseirat and Az-Zawayda. The April 30 impact site remains unidentified. Accounts differ on which hospital received the casualties, and neither hospital location establishes coverage.",
         "Conduct evidence": "The documents support reviewing the death and hospital scene. They do not establish a person controlling the child’s location or knowingly keeping anyone exposed to a strike.",
         "Evidence still needed": "Identify the child and original location with independent evidence, check the hospital branch and match the relevant notice and response."
       },
@@ -10403,7 +10455,7 @@
         "Assessment": "AP photographer Mariam Dagga documents the same infant, Nasser Hospital and the family's overnight strike in Khan Younis on April 16, 2025. AP's coverage and family accounts identify the child and the home. Siyam and Seiam are transliterations.",
         "Incident evidence": "AP photographer Mariam Dagga independently identifies Ahlam Siyam at Nasser Hospital. Her grandfather described a blast that woke the family and prior displacement from Rafah. Local reporting places the rooftop tent near Nasser Medical Complex.",
         "Israeli response and investigation": "No public Israeli response or investigation specifically tied to the Siyam family’s rooftop tent was located.",
-        "Advance warning": "The April 12 IDF order was posted on X for southeastern Khan Younis neighborhoods. The available field account places this tent near Nasser Medical Complex in western Khan Younis. The reviewed notice has no verified match to the tent site before the April 16 hospital photographs.",
+        "Advance warning": "The April 12 IDF map posted on X lists eight blocks in southeastern Khan Younis. The field account places the tent near Nasser Medical Complex in western Khan Younis. The sources do not identify the tent’s precise location or establish that an earlier order covered it.",
         "Conduct evidence": "The grandfather’s account documents prior displacement and a blast while the family was sleeping. It gives no evidence that anyone compelled the child’s presence or obstructed their departure.",
         "Evidence still needed": "Geolocate the building and compare the dated order boundaries with its address. Seek family communications and any military response to the strike."
       },
@@ -11045,7 +11097,7 @@
         "Assessment": "Al Jazeera cites medical sources reporting seven deaths at the August 21 Bani Suheila tent site, including two children. A PRC chronology gives a higher count and links to Ma'an's contemporaneous reporting. The available accounts do not establish whether the figures cover the same population or identify the toddler taken to Nasser.",
         "Incident evidence": "Al Jazeera cites medical sources reporting seven deaths at the August 21 Bani Suheila tent site, including two children. A PRC chronology gives a higher count and links to Ma'an's contemporaneous reporting. The available accounts do not establish whether the figures cover the same population or identify the toddler taken to Nasser.",
         "Israeli response and investigation": "No Israeli response or investigation was matched to the unnamed child.",
-        "Advance warning": "The IDF issued an August 8 order naming Bani Suheila, and AFP reported that leaflets were dropped in eastern Khan Younis. The August 21 tent strike was reported in Bani Suheila. The sources leave the site's location within the designated area and its connection to the photographed child unverified.",
+        "Advance warning": "The IDF posted a mapped August 8 order on X naming Bani Suheila. AFP also reported leaflets dropped in eastern Khan Younis. The August 21 tent strike was reported in Bani Suheila, but its location within the mapped area and its connection to the pictured child are unverified.",
         "Conduct evidence": "The reviewed sources do not establish that a caregiver or armed group directed anyone pictured into danger.",
         "Evidence still needed": "Identify the child, the intake location and a precise site or primary notice for the actual impact."
       },
@@ -11069,6 +11121,10 @@
         {
           "label": "AFP coverage of August 8 leaflets and the areas named",
           "url": "https://today.lorientlejour.com/article/1423338/gaza-residents-flee-khan-younis-en-masse-ahead-of-new-israeli-operation.html"
+        },
+        {
+          "label": "Original August 8 order and map",
+          "url": "https://gazamaps.com/displacement/20"
         },
         {
           "label": "Getty catalogue reference",
@@ -11362,7 +11418,7 @@
       "notes": {
         "Assessment": "Two dpa captions date mourning at Nasser Hospital to March 20, 2025. One listing gives March 19 as its creation date and March 20 as its upload date. The companion frame gives March 20 as the creation date. PCHR and OCHA document overnight strikes in the area. The photographs have yet to be matched to a named casualty in those records.",
         "Israeli response and investigation": "No Israeli response and targeting account was matched to the named child. The area notices and wider operational statements do not identify his incident.",
-        "Advance warning": "The UN reported March 19 airdropped evacuation leaflets in parts of Gaza and a March 20 order for eastern Khan Younis. OCHA reports a 2:30 a.m. March 20 strike in Abasan al-Kabira, but the photographed child and his impact site are unidentified. The sources do not establish a prior notice covering his location.",
+        "Advance warning": "The UN identified Beit Lahia and Beit Hanoun among the areas receiving March 19 leaflets. The March 20 eastern Khan Younis map was posted on X at about 3:31 p.m. Gaza time, after the 2:30 a.m. Abasan al-Kabira strike reported by OCHA. That strike has not been linked to the pictured child, and the earlier Khan Younis orders cannot be matched to his location.",
         "Conduct evidence": "No evidence reviewed documents what an adult or group directed this child to do or whether anyone stopped the family leaving. The notices define an address and timing check.",
         "Evidence still needed": "Identify the family and strike hour from the agency or hospital source and compare them with the geographic limits and timing of both orders."
       },
@@ -11382,6 +11438,10 @@
         {
           "label": "UN March 20 briefing",
           "url": "https://www.un.org/sg/en/content/highlight/2025-03-20.html"
+        },
+        {
+          "label": "Original March 20 eastern Khan Younis order on X",
+          "url": "https://x.com/avichayadraee/status/1902714593367019971"
         },
         {
           "label": "Getty catalogue reference",
@@ -11689,7 +11749,7 @@
         "Assessment": "Getty places the scene at Al-Shifa on July 9 and attributes the deaths to an attack on Al-Shati. Separate Reuters and Xinhua photographs document damage from a strike on the camp that day.",
         "Incident evidence": "Reuters and Xinhua separately documented strike damage at Al-Shati on July 9. The Getty series dates mourning at Al-Shifa to that day and attributes the casualties to Al-Shati. The matched evidence is strongest on the location and date of the camp strike, with individual identity still open.",
         "Israeli response and investigation": "The military described wider operations that day. No response or inquiry matched the individual Al-Shati casualties shown in the Getty sequence.",
-        "Advance warning": "Reuters and Xinhua date the candidate Al-Shati strike to July 9. The July 11 southern Rimal notice and the July 15 broader notice were posted on X after that candidate strike. The June 29 map gives earlier Gaza City context, with no verified coverage of the impact.",
+        "Advance warning": "Reuters and Xinhua date the candidate Al-Shati strike to July 9. The July 11 southern Rimal notice and the July 15 broader notice were posted on X afterward. The June 29, June 30 and July 2 maps name specific blocks. The candidate impact’s block remains unverified.",
         "Conduct evidence": "The separate camera views document damage and mourning. They do not establish who managed the movements of individual civilians before the strike.",
         "Evidence still needed": "Find the precise address and casualty list and distinguish this impact from other July 9 strikes before applying a warning."
       },
@@ -11705,6 +11765,14 @@
         {
           "label": "Original June 29 Gaza City and North Gaza notice and map",
           "url": "https://gazamaps.com/displacement/124"
+        },
+        {
+          "label": "Original June 30 Gaza City and North Gaza notice and map",
+          "url": "https://gazamaps.com/displacement/125"
+        },
+        {
+          "label": "Original July 2 North Gaza notice and map",
+          "url": "https://gazamaps.com/displacement/127"
         },
         {
           "label": "Original July 11 Gaza City notice and map",
@@ -11868,7 +11936,7 @@
         "Assessment": "Getty’s headline calls Nabhan’s death an airstrike and its caption places Nuseirat in Gaza City. AP reported an artillery attack in central Gaza, citing hospital officials. CNN quotes Al-Awda Hospital describing a tank shell and Nabhan’s nephew describing tank shelling in the neighborhood. The child mentioned in the caption is Reem, who died in a separate November 2023 incident. Three supplemental captions repeat the Gaza City dateline while explicitly naming Nuseirat. Their body text describes the death as an Israeli attack without specifying an airstrike. The weapons discrepancy is attached to the wording in the original flagged listing. Six newly found companion listings repeat the Gaza City dateline and name Nuseirat. The caption also mentions Rim’s death, a separate earlier event. The repeated dateline does not change where Nuseirat or the hospital is located.",
         "Incident evidence": "AP and CNN cite hospital and family sources describing artillery or tank shelling in Nuseirat. Getty’s original headline uses airstrike, and a dateline assigns Nuseirat to Gaza City. The accompanying reference to his granddaughter Reem concerns a separate 2023 incident.",
         "Israeli response and investigation": "The reviewed records do not identify an Israeli statement or published inquiry on the shelling linked to Nabhan. A response on his granddaughter’s death would need to be recorded in the separate 2023 case.",
-        "Advance warning": "OCHA documents December displacement orders in Deir al-Balah governorate, where Nuseirat is located. A public IDF map was posted on X on December 14. The identified records do not place the December 16 shelling that killed Khaled Nabhan in a warned block or establish receipt.",
+        "Advance warning": "The December 11 and 14 IDF maps on X named selected blocks in central Gaza. Khaled Nabhan was reported killed around midday on December 16 in Nuseirat. The reporting does not locate the shelling within a warned block or establish receipt.",
         "Conduct evidence": "The case reviews the death of an adult. No inference about how the granddaughter came to be at risk can be drawn from photos of Nabhan’s later funeral.",
         "Evidence still needed": "Locate the exact incident site and any response or investigation tied to it. Preserve separate incident records for Nabhan and Reem."
       },
@@ -11886,8 +11954,16 @@
           "url": "https://www.ochaopt.org/content/humanitarian-situation-update-247-gaza-strip"
         },
         {
-          "label": "Archived December 14 IDF map",
+          "label": "Original December 11 IDF map",
+          "url": "https://gazamaps.com/displacement/59"
+        },
+        {
+          "label": "Original December 14 IDF map",
           "url": "https://gazamaps.com/displacement/62"
+        },
+        {
+          "label": "Al Jazeera family interviews and strike time",
+          "url": "https://www.aljazeera.com/features/2024/12/17/grieving-the-gaza-granddad-who-wept-for-the-soul-of-his-soul"
         },
         {
           "label": "Getty catalogue reference",
@@ -12145,7 +12221,7 @@
         "Assessment": "Getty’s structured dates place the series on May 8, 2025. The caption text repeats the year 20225, including in all 11 newly checked listings. OCHA records a May 8 strike in Nuseirat. WAFA separately cites Al-Awda Hospital in Nuseirat on casualties from Al-Sawariha. The exact source of each pictured injury remains unverified. Seven companion listings repeat the Gaza City dateline and render the year as 20225. Getty’s creation dates place the series in May 2025.",
         "Incident evidence": "The repeated year 20225 is a caption error given the Getty metadata and contemporaneous reporting. OCHA records a May 8 Nuseirat strike and WAFA cites the hospital for casualties from Al-Sawariha. The pictured children still require an individual strike match.",
         "Israeli response and investigation": "No published Israeli response was identified for the exact casualty group depicted across the captions.",
-        "Advance warning": "The IDF posted a map on X late April 6 covering parts of Nuseirat and Az-Zawayda. OCHA places the May 8 candidate near Salah al-Deen Road in Nuseirat camp. The records do not place that point within the mapped blocks or establish the link to every photographed casualty.",
+        "Advance warning": "The IDF posted its April 6 order on X for blocks 2332–2336. OCHA places one May 8 strike near Salah al-Deen Road, while WAFA reports a strike in Al-Sawariha, west of the camp. The photographed casualties have not been linked to a location inside the order area.",
         "Conduct evidence": "The reports describe hospital arrival. They do not establish decisions or actions by relatives or armed groups in the moments before the underlying harm.",
         "Evidence still needed": "Resolve the relevant origin location and casualty group, correct the date for research purposes and match any target statement or warning."
       },
@@ -12390,7 +12466,7 @@
         "Assessment": "AFP photographed mourners beside shrouded bodies at Nasser Hospital on December 27, 2023, independently of the Belal Khaled Anadolu series. That corroborates the reported venue, date and mortuary activity. Reuters separately reported a strike near Al-Amal Hospital that day. The public records reviewed do not connect the pictured child or any specific subject to that strike.",
         "Incident evidence": "AFP photographed mourners beside shrouded bodies at Nasser Hospital on December 27, 2023, independently of the Belal Khaled Anadolu series. That corroborates the reported venue, date and mortuary activity. Reuters separately reported a strike near Al-Amal Hospital that day. The public records reviewed do not connect the pictured child or any specific subject to that strike.",
         "Israeli response and investigation": "No public Israeli statement or inquiry was matched to the specific people pictured.",
-        "Advance warning": "OCHA records December 2023 military relocation directions, and earlier mapped instructions for parts of Khan Younis were posted on X. The December 27 Nasser images have no established link to the separately reported Al-Amal-area strike or another verifiable impact site.",
+        "Advance warning": "IDF maps posted on X on December 2, 4 and 14 covered parts of Khan Younis. A late December OCHA update also records an order for camps in central Gaza. The December 27 Nasser hospital images have no established link to the reported Al-Amal-area strike or another impact site.",
         "Conduct evidence": "The reviewed sources do not establish that a caregiver or armed group directed anyone pictured into danger.",
         "Evidence still needed": "Match the anonymous child and relatives to a named intake, family account or distinctly matching independent frame."
       },
@@ -12416,8 +12492,16 @@
           "url": "https://www.onmanorama.com/news/world/2023/12/27/israel-returns-many-dead-bodies-to-gaza-war-may-last-many-more-months.amp.html"
         },
         {
-          "label": "Archived December 2 IDF map",
+          "label": "Original December 2 IDF map",
           "url": "https://gazamaps.com/displacement/42"
+        },
+        {
+          "label": "Original December 4 IDF map",
+          "url": "https://gazamaps.com/displacement/41"
+        },
+        {
+          "label": "Original December 14 IDF map",
+          "url": "https://gazamaps.com/displacement/31"
         },
         {
           "label": "Getty catalogue reference",
@@ -12879,7 +12963,7 @@
         "Assessment": "Reuters photographer Hatem Khaled separately documented mourning and children’s bodies at Nasser Hospital in coverage published April 25. OCHA records two strikes on residential buildings in southeastern Khan Younis that afternoon. Getty refers more broadly to attacks on houses and tents. The individual links to specific strikes remain open.",
         "Incident evidence": "Reuters photographer Hatem Khaled documented mourning and children’s bodies at Nasser. OCHA identifies two separate southeastern Khan Younis residential attacks on April 25. Getty’s wider language includes houses and tents, so no exact photo-to-strike match follows.",
         "Israeli response and investigation": "No matched Israeli target response or inquiry was located for the particular children shown. Separate Khan Younis strikes require separate case matching.",
-        "Advance warning": "The April 12 IDF order posted on X named Al-Fukhkhari, where OCHA records one April 25 strike at 3:10 p.m. OCHA also describes a separate impact in southeastern Khan Younis ten minutes earlier. Coverage of the Al-Fukhkhari candidate is supported. The Getty group cannot be tied to that impact or to precise sites for the other casualties.",
+        "Advance warning": "Prior area notice is documented for one candidate strike. The April 12 IDF order posted on X named Al-Fukhkhari, where PCHR places the al-Amour family home strike at 3:10 p.m. on April 25. PCHR also records other strikes that day, including a tent hit in western Khan Younis. The Getty group has not been linked to the al-Amour strike, and household receipt is unverified.",
         "Conduct evidence": "The photographs record the hospital scene. The incident reporting does not identify who directed any particular child’s movements before an attack.",
         "Evidence still needed": "Match each of the two incidents to named casualties and then compare exact order polygons, travel conditions and impact times."
       },
@@ -12899,6 +12983,10 @@
         {
           "label": "Original April 12 southeast Khan Younis order and map",
           "url": "https://gazamaps.com/displacement/92"
+        },
+        {
+          "label": "PCHR field chronology of the April 25 al-Amour home and tent strikes",
+          "url": "https://pchrgaza.org/a-pattern-of-genocide-israel-escalates-attacks-on-families-and-shelters-in-gaza/"
         },
         {
           "label": "Getty catalogue reference",
@@ -13061,7 +13149,7 @@
         "Assessment": "Three Omar Al-Qattaa Getty listings describe children killed in overnight strikes and mourners at Al-Shifa Hospital on July 15. Reuters photographer Mahmoud Issa independently documented a named child and parent at Al-Shifa that day after an overnight strike. The shared hospital and date are supported. The specific people and strike locations in the AFP frames remain unverified. Four additional AFP captions share the same photographer, Al-Shifa location and July 15 date. Their specific casualty identities remain unverified. Two Majdi Fathi frames document the hospital’s July 15 aftermath. The captions give no unique incident or identify an Al-Shati family.",
         "Incident evidence": "Reuters and AP independently document July 15 Al-Shifa arrivals and named casualties from overnight Gaza City strikes. The Getty AFP and Majdi Fathi frames show the same hospital date. They cannot be assigned to the Nassar home attack or another family solely from the morgue setting.",
         "Israeli response and investigation": "Contemporaneous reporting said the military did not immediately comment on the overnight strikes described there. A wider operational statement does not settle responsibility or targeting for the individuals in the Getty series.",
-        "Advance warning": "The July 11 and July 15 maps were posted by the IDF on X. The second was posted around 8:18 a.m. local, after the overnight period described by Reuters. The morgue photographs cannot establish which patients came from sites covered by the earlier order.",
+        "Advance warning": "The July 11 map posted on X named two southern Rimal blocks. The broader July 15 map appeared around 8:18 a.m. Gaza time after the overnight period described by Reuters. The morgue photos do not link the pictured casualties to an impact within either of the July 11 blocks.",
         "Conduct evidence": "The independent photographs document several families. The shared location does not establish how particular children came to be at the different struck sites.",
         "Evidence still needed": "Identify the original location for each set of frames and avoid merging with the separate Al-Shati file without a named match."
       },
@@ -13108,7 +13196,7 @@
         "Assessment": "The April 22 Getty caption describes three deaths including two children in a strike at Nuseirat. WAFA's contemporaneous report, citing medical sources, records three killed including two girls in a strike on a group north of the camp that day. Anadolu's footage account places the victims at Al-Awda. It shares Getty's reporting lineage. The Getty dateline says Gaza City. UN records place the Nuseirat branch in central Gaza. Both listed photos repeat the same agency description.",
         "Incident evidence": "WAFA cites medical sources on three deaths including two girls north of Nuseirat. Anadolu’s footage places the aftermath at Al-Awda and shares the Getty reporting source. The precise strike location and which child appears in the frames are still unverified.",
         "Israeli response and investigation": "No public Israeli statement or inquiry was matched to this particular strike in the sources reviewed.",
-        "Advance warning": "The April 6 IDF map posted on X covers parts of Nuseirat and Az-Zawayda. The April 22 field report places the strike at a gathering north of Nuseirat. That description leaves the impact's inclusion in the mapped area and receipt of any warning unverified.",
+        "Advance warning": "The April 6 IDF order was posted on X and covered blocks 2332–2336 in parts of Nuseirat and Az-Zawayda. The April 22 field report places the gathering north of Nuseirat without a location precise enough to compare with those blocks. Receipt also remains unverified.",
         "Conduct evidence": "The available accounts establish an injured or deceased civilian group in the incident context. They do not show someone ordering or keeping a child in a known strike area.",
         "Evidence still needed": "Obtain the point of impact and an independent casualty match, then check notice boundaries and any military response by time and place."
       },
@@ -13366,7 +13454,7 @@
         "Assessment": "WAFA's reporting separates Al-Rimal injuries from the injury of a child fleeing on Rashid Street. A separately reported Bakr family funeral concerns a September 27 strike and six bodies received at Shifa. The anonymous Anadolu child cannot be assigned to either reporting chain. Reuters Connect’s Anadolu image is a republication.",
         "Incident evidence": "WAFA's reporting separates Al-Rimal injuries from the injury of a child fleeing on Rashid Street. A separately reported Bakr family funeral concerns a September 27 strike and six bodies received at Shifa. The anonymous Anadolu child cannot be assigned to either reporting chain. Reuters Connect’s Anadolu image is a republication.",
         "Israeli response and investigation": "No public Israeli statement or inquiry was found that identifies the impact behind this photograph.",
-        "Advance warning": "The September 9 citywide order was posted on X. It predates the funeral. The anonymous child has not been matched to a strike within Gaza City after the order. Household receipt remains unknown.",
+        "Advance warning": "The September 9 citywide Gaza City order was posted on X before the funeral. The child’s fatal strike has not been located or dated, so the order’s application is unverified. A separate leaflet drop filmed by Reuters on September 29 followed the photos.",
         "Conduct evidence": "The case sources do not establish that any caregiver or armed group directed the pictured people into danger.",
         "Evidence still needed": "Obtain the name and hospital or rescue record and match the date of impact separately from burial."
       },
@@ -13394,6 +13482,10 @@
         {
           "label": "Original September 9 citywide order and map",
           "url": "https://gazamaps.com/displacement/152"
+        },
+        {
+          "label": "Reuters video of leaflets falling over Gaza City on September 29",
+          "url": "https://www.reutersconnect.com/item/israeli-forces-drop-leaflets-over-gaza-city-urging-people-to-leave/dGFnOnJldXRlcnMuY29tLDIwMjU6bmV3c21sX1ZBODg0NzI5MDkyMDI1UlAx"
         },
         {
           "label": "Getty catalogue reference",
@@ -13442,10 +13534,10 @@
       "outcome": "unresolved",
       "summary": "Al-Rimal strike is documented. The girl's origin remains open.",
       "notes": {
-        "Assessment": "WAFA records a July 20 strike on an Al-Rimal desalination facility. AP independently documented Zikim aid-seeker deaths and casualties at Al-Shifa that day, a distinct source of patient arrivals. Neither report identifies the child carried by an Anadolu photographer or establishes that the girl died at the water facility.",
-        "Incident evidence": "WAFA records a July 20 strike on an Al-Rimal desalination facility. AP independently documented Zikim aid-seeker deaths and casualties at Al-Shifa that day, a distinct source of patient arrivals. Neither report identifies the child carried by an Anadolu photographer or establishes that the girl died at the water facility.",
+        "Assessment": "WAFA dates the Al-Rimal desalination plant strike to July 21, one day after the Getty photographs. AP documented casualties from the July 20 Zikim aid-seeker incident arriving at Al-Shifa. The incident behind the photographs and the identity of the child carried by the Anadolu photographer remain unverified.",
+        "Incident evidence": "WAFA dates the Al-Rimal desalination plant strike to July 21, one day after the Getty photographs. AP documented casualties from the July 20 Zikim aid-seeker incident arriving at Al-Shifa. The incident behind the photographs and the identity of the child carried by the Anadolu photographer remain unverified.",
         "Israeli response and investigation": "No public Israeli response or inquiry was located for a specifically identified Al-Rimal casualty in this sequence.",
-        "Advance warning": "The July 20 morning IDF post on X covered eastern Deir al-Balah. A separate afternoon map restated broader restrictions. The Al-Rimal desalination-site candidate cannot be linked to the photographed child or placed under a confirmed prior notice.",
+        "Advance warning": "The July 20 morning IDF post on X covered parts of Deir al-Balah. A broader map was posted that afternoon. The reported Al-Rimal desalination plant strike happened on July 21, after the photos. The pictured casualties’ impact site and time remain unverified.",
         "Conduct evidence": "The case sources do not establish that any caregiver or armed group directed the pictured people into danger.",
         "Evidence still needed": "Get the child’s identity, casualty register and a specific Gaza City strike record."
       },
@@ -13477,6 +13569,10 @@
         {
           "label": "Original July 20 afternoon map",
           "url": "https://gazamaps.com/displacement/136"
+        },
+        {
+          "label": "QNA dispatch dating the Al-Rimal desalination plant strike to July 21",
+          "url": "https://qna.org.qa/en/news/news-details?date=21%2F07%2F2025&id=israeli-occupation-airstrike-on-gazas-water-desalination-plant-kills-five"
         },
         {
           "label": "Getty catalogue reference",
@@ -13652,7 +13748,7 @@
         "Assessment": "Reuters photographer Ramadan Abed independently photographed the May 18 funeral of strike casualties at Al-Aqsa Martyrs Hospital. In a separately documented case, family testimony given to MADA records the transport of the Abu Seif and Qandil family to Al-Aqsa after their home was struck. These records corroborate the same-day hospital aftermath. They do not identify every casualty in the Getty series or tie the whole group to one strike.",
         "Incident evidence": "Reuters photographer Ramadan Abed independently photographed the May 18 funeral of strike casualties at Al-Aqsa Martyrs Hospital. In a separately documented case, family testimony given to MADA records the transport of the Abu Seif and Qandil family to Al-Aqsa after their home was struck. These records corroborate the same-day hospital aftermath. They do not identify every casualty in the Getty series or tie the whole group to one strike.",
         "Israeli response and investigation": "The IDF announced its expanded operation on May 18. The reviewed statement does not identify the people in the Getty sequence or announce a case-specific inquiry.",
-        "Advance warning": "The May 18 order for parts of Deir al-Balah and Khan Younis was posted on X at about 7:22 p.m. local. It followed the documented dawn Abu Seif strike. OCHA records leaflets over Al Birkeh on May 17. Individual strike locations and times for the wider group remain unverified, so coverage cannot be assigned to the series.",
+        "Advance warning": "The May 18 order for parts of Deir al-Balah and Khan Younis was posted on X at about 7:22 p.m. local. It followed the documented dawn Abu Seif strike. A May 15 repost lists selected blocks and OCHA records leaflets over Al Birkeh on May 17. The other casualties in the hospital series lack a linked impact site and time for comparison with those notices.",
         "Conduct evidence": "The case sources do not establish that any caregiver or armed group directed the pictured people into danger.",
         "Evidence still needed": "Match named hospital admissions to individual AFP frames before assigning impact sites and notice timing to those pictured."
       },
@@ -13682,6 +13778,10 @@
           "url": "https://www.idf.il/295970"
         },
         {
+          "label": "May 15 contemporaneous repost listing the affected blocks",
+          "url": "https://t.me/mohnadQ/57378"
+        },
+        {
           "label": "Original May 18 evening notice and map",
           "url": "https://gazamaps.com/displacement/99"
         },
@@ -13703,7 +13803,7 @@
         "Assessment": "Reuters photographer Hatem Khaled independently documented a funeral at Nasser Hospital for people killed in strikes on May 18. AP photographer Abdel Kareem Hana independently documented same-day funerals in Khan Younis, including the named Zenati family. OCHA reports multiple separate overnight strikes. The individual people and impact sites in the Getty frames remain unmatched.",
         "Incident evidence": "Reuters photographer Hatem Khaled independently documented a funeral at Nasser Hospital for people killed in strikes on May 18. AP photographer Abdel Kareem Hana independently documented same-day funerals in Khan Younis, including the named Zenati family. OCHA reports multiple separate overnight strikes. The individual people and impact sites in the Getty frames remain unmatched.",
         "Israeli response and investigation": "In its May 18 briefing the IDF announced Operation Gideon’s Chariots. The operation-level statement does not address the people in the Getty sequence or provide a case-specific inquiry.",
-        "Advance warning": "The IDF posted the May 18 mapped order on X at about 7:22 p.m. local, and the larger Khan Younis order the next day. OHCHR records multiple tent strikes before dawn on May 18. The exact fatal sites for the funeral series and their match to any earlier notice remain open.",
+        "Advance warning": "The IDF posted the May 18 mapped order on X at about 7:22 p.m. local, and the larger Khan Younis order the next day. OHCHR records multiple tent strikes in Al-Mawasi before dawn on May 18. The funeral series does not identify which people came from those strikes. The earlier May 15 notice listed selected blocks, and its coverage of their fatal sites remains unverified.",
         "Conduct evidence": "The case sources do not establish that any caregiver or armed group directed the pictured people into danger.",
         "Evidence still needed": "Compare named photos and Nasser intake records with the Getty sequence to assign each relevant casualty to a strike and test notice timing."
       },
@@ -13735,6 +13835,10 @@
         {
           "label": "IDF spokesperson’s May 18 operation briefing",
           "url": "https://www.idf.il/295970"
+        },
+        {
+          "label": "May 15 contemporaneous repost listing the affected blocks",
+          "url": "https://t.me/mohnadQ/57378"
         },
         {
           "label": "Original May 18 evening notice and map",
