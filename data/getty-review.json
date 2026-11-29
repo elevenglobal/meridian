@@ -900,7 +900,7 @@
         "Assessment": "PCHR’s field documentation places the July 3, 2025 strike at Mustafa Hafez Preparatory School for Girls in Gaza City around 1:40 a.m., reports 16 deaths, and identifies the Hajilah family among those affected. AFP interviewed a mourner at Al-Shifa and WAFA documented transfers there. Al Jazeera later interviewed a father whose child was burned and relatives killed in the strike. The sources corroborate the school strike and hospital aftermath. Getty’s early minimum of 13 and later reports from other sources are attributable estimates.",
         "Incident evidence": "PCHR’s field documentation places the July 3, 2025 strike at Mustafa Hafez Preparatory School for Girls in Gaza City around 1:40 a.m., reports 16 deaths, and identifies the Hajilah family among those affected. AFP interviewed a mourner at Al-Shifa and WAFA documented transfers there. Al Jazeera later interviewed a father whose child was burned and relatives killed in the strike. The sources corroborate the school strike and hospital aftermath. Getty’s early minimum of 13 and later reports from other sources are attributable estimates.",
         "Israeli response and investigation": "In response to AFP’s query, the Israeli military said it struck a Hamas operative in a command center in Gaza City and reported taking steps to reduce civilian harm. It did not provide a public inquiry outcome or evidence sufficient to independently confirm the claimed role or use of the site.",
-        "Advance warning": "PCHR locates the July 3 strike at Mustafa Hafez School in western Rimal around 1:40 a.m. The June 29 order was posted on X for listed Gaza City blocks. The available record does not match the school to the mapped area, and the July 11 Rimal order came later. The military cited general precautions without documenting direct delivery to the school.",
+        "Advance warning": "PCHR places the strike at Mustafa Hafez School at about 1:40 a.m. on July 3. The school footprint intersects two numbered blocks. Neither appears in the June 29, June 30 or July 2 IDF orders posted on X. The July 11 post includes one of the school’s blocks, eight days after the strike. The military cited general precautions without documenting direct delivery of a warning to the school.",
         "Conduct evidence": "Witnesses describe people sheltering in the school and a fire after the strike. The reviewed sources do not support an allegation that a parent or armed group sent a specific child there in anticipation of the strike.",
         "Evidence still needed": "A final incident-level roster would help reconcile the published tolls. A timestamped notice or occupant testimony about receipt would help establish whether people had warning and time to leave."
       },
@@ -942,12 +942,29 @@
           "url": "https://gazamaps.com/displacement/131"
         },
         {
+          "label": "UNICEF map layer of Gaza’s numbered blocks",
+          "url": "https://gis.unicef.org/server/rest/services/Map_MIL2/MapServer/19"
+        },
+        {
+          "label": "June 30 order and map",
+          "url": "https://gazamaps.com/displacement/125"
+        },
+        {
+          "label": "July 2 order and map",
+          "url": "https://gazamaps.com/displacement/127"
+        },
+        {
+          "label": "Mapped Mustafa Hafez School footprint",
+          "url": "https://www.openstreetmap.org/way/1128227502"
+        },
+        {
           "label": "Getty catalogue reference",
           "url": "https://www.gettyimages.com.mx/detail/fotograf%C3%ADa-de-noticias/relatives-of-palestinians-who-lost-their-lives-fotograf%C3%ADa-de-noticias/2222619090"
         }
       ],
       "evidence_tags": [
-        "area-context"
+        "area-context",
+        "later-notice"
       ]
     },
     {
@@ -1942,7 +1959,7 @@
         "Assessment": "The IDF and ISA confirm the overnight strike and state the site was a command center. WAFA’s updated toll followed the lower early count in the Getty series. Euro-Med investigators recorded survivor Odeh’s account. The identified sources cannot establish warning receipt for each photographed person.",
         "Incident evidence": "Field investigators, independent reporting and the IDF statement corroborate the overnight strike on the school complex. Euro-Med interviewed survivors and WAFA later reported a higher toll than the early Getty minimum. A separate witness investigation corroborates the shelter setting.",
         "Israeli response and investigation": "The IDF and ISA confirmed the operation and said the site housed a Hamas and Islamic Jihad command center. This is the official target account. A formal public finding on the civilian casualties or the evidence behind that account was not identified.",
-        "Advance warning": "Witnesses reported no warning to the school before the early May 26 strike. The IDF's large May 26 evacuation map was publicly posted after the strike. Earlier Gaza City orders were limited to mapped areas. The records reviewed leave any match to the school unverified.",
+        "Advance warning": "Witnesses reported no warning to the school before the early May 26 strike. Comparing the mapped school site to the archived IDF orders from March 18 through May 26 found no order naming its block. The broad May 26 map was posted on X after the strike. The public record leaves direct delivery and any earlier notice outside the archive unverified.",
         "Conduct evidence": "Firsthand accounts describe people sleeping in a displacement shelter. The official allegation about military use needs site-specific corroboration, and the evidence reviewed does not identify a person directing children to stay after warning.",
         "Evidence still needed": "Verify the asserted command-center use and decision-time information about civilians, and compare any military notice or inquiry with survivor testimony."
       },
@@ -1962,6 +1979,18 @@
         {
           "label": "Guardian witness and site investigation",
           "url": "https://www.theguardian.com/world/2025/jul/17/european-missile-group-mbda-selling-parts-for-bombs-that-have-killed-children-in-gaza"
+        },
+        {
+          "label": "UNICEF map layer of Gaza’s numbered blocks",
+          "url": "https://gis.unicef.org/server/rest/services/Map_MIL2/MapServer/19"
+        },
+        {
+          "label": "Archived Gaza evacuation orders",
+          "url": "https://gazamaps.com/gaza"
+        },
+        {
+          "label": "Mapped Fahmi al-Jarjawi School footprint",
+          "url": "https://www.openstreetmap.org/way/41256716"
         },
         {
           "label": "Original May 26 broad evacuation notice and map",
@@ -2796,7 +2825,7 @@
         "Assessment": "WAFA quotes paramedics on a strike on the Nassar home and early deaths, with others missing. APA Images separately documents the site and family aftermath. Getty gives a higher figure. The available records do not establish the final roster or notice delivery.",
         "Incident evidence": "WAFA’s early report identified five deaths and people still missing after the strike. APA’s independently credited site photos document the aftermath. The higher Getty figure could reflect a later count, and a complete roster remains open.",
         "Israeli response and investigation": "The retrieved sources did not establish a response or inquiry by the Israeli military specific to the Nassar home. Reports of other Gaza City strikes around the same time cannot be attributed to this household without matching the event.",
-        "Advance warning": "Coverage unverified. The IDF posted mapped orders on X on July 11 (south Rimal blocks 783 and 784) and July 15 (a larger set of blocks). WAFA places the strike near Martyrs' Square in Al-Shati. The July 15 post was at about 8:18 a.m. local time, and the incident sources do not date the impact precisely enough or verify its inclusion within an earlier published boundary.",
+        "Advance warning": "Advance coverage remains unverified. WAFA places the Nassar home near Martyrs’ Square in Al-Shati, and AFP saw rescuers at the rubble. The July 11 IDF post on X named southern Rimal blocks. The July 15 post appeared at about 8:18 a.m. local time. Neither map includes the two Al-Shati landmarks checked, and the house’s exact block and time of impact remain unverified. The case sources do not establish a notice delivered to the family.",
         "Conduct evidence": "The sources place casualties at the home. They do not establish what a parent or armed group knew about an incoming strike, who made decisions, or whether anyone was unable to leave.",
         "Evidence still needed": "Obtain a dated address-level order or witness account. Reconcile the final casualty list and verify the connection between the Getty and APA scenes."
       },
@@ -2824,6 +2853,22 @@
         {
           "label": "Original July 15 Gaza City and North Gaza notice and map",
           "url": "https://gazamaps.com/displacement/132"
+        },
+        {
+          "label": "UNICEF map layer of Gaza’s numbered blocks",
+          "url": "https://gis.unicef.org/server/rest/services/Map_MIL2/MapServer/19"
+        },
+        {
+          "label": "AFP eyewitness reporting at the Nassar home",
+          "url": "https://today.lorientlejour.com/article/1469400/gazas-civil-defense-reports-18-killed-by-israeli-raids-gunfire.html"
+        },
+        {
+          "label": "Mapped Al-Shati camp landmark",
+          "url": "https://www.openstreetmap.org/node/14357108980"
+        },
+        {
+          "label": "Mapped Al-Shati mosque landmark",
+          "url": "https://www.openstreetmap.org/node/504284571"
         },
         {
           "label": "Getty catalogue reference",
@@ -5483,7 +5528,7 @@
         "Assessment": "Al Mezan's field chronology identifies five-year-old Zain Hani Jihad Salama among five people killed at about 11:25 on September 24 in Block 7 of Al-Bureij. It describes an aircraft strike on people in front of a Fayed family home. The Getty-linked agency caption describes an attack on a house, changing the reported point of impact. The September 25 OCHA entry is not needed to identify this case.",
         "Incident evidence": "Al Mezan's field chronology identifies five-year-old Zain Hani Jihad Salama among five people killed at about 11:25 on September 24 in Block 7 of Al-Bureij. It describes an aircraft strike on people in front of a Fayed family home. The Getty-linked agency caption describes an attack on a house, changing the reported point of impact. The September 25 OCHA entry is not needed to identify this case.",
         "Israeli response and investigation": "No public Israeli comment or investigation was identified that matches the September 24 Block 7 deaths.",
-        "Advance warning": "Al Mezan identifies the September 24 strike in Block 7 of Al-Bureij. The October 5 order for parts of Bureij and Nuseirat was posted on X later. The July displacement records give broader context without identifying a prior notice for Block 7 or its delivery method there.",
+        "Advance warning": "Al Mezan places the September 24 strike in Al-Bureij camp’s Block 7. The IDF’s July 28 post on X named five military map blocks. None includes a site Airwars independently located within camp Block 7 while examining a separate 2023 strike. That comparison leaves the September impact point and any household receipt unresolved. The IDF’s October 5 post came after the strike.",
         "Conduct evidence": "The case sources provide no evidence that a caregiver or armed group directed a child into danger.",
         "Evidence still needed": "Check hospital intake and obtain an address-level notice or another witness account to test the point of impact and lead time."
       },
@@ -5499,6 +5544,22 @@
         {
           "label": "Contemporaneous republication with Anadolu caption and credit",
           "url": "https://zeteo.com/p/october-7-one-year-genocide-israel-children"
+        },
+        {
+          "label": "UNICEF map layer of Gaza’s numbered blocks",
+          "url": "https://gis.unicef.org/server/rest/services/Map_MIL2/MapServer/19"
+        },
+        {
+          "label": "IDF July 28 order on X",
+          "url": "https://x.com/AvichayAdraee/status/1817566489676791840"
+        },
+        {
+          "label": "Contemporaneous report reproducing the July 28 block list",
+          "url": "https://mobil.aa.com.tr/ar/إسرائيل/غزة-نزوح-قسري-واسع-لآلاف-الفلسطينيين-من-مخيم-البريج-/3287833"
+        },
+        {
+          "label": "Airwars geolocation in camp Block 7 for a separate 2023 strike",
+          "url": "https://airwars.org/incidents/ispt0692-october-28-2023"
         },
         {
           "label": "Original October 5 Bureij and Nuseirat map",
