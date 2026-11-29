@@ -112,6 +112,10 @@
     width: clamp(250px, 74vw, 330px);
   }
 
+  .explorer-footer {
+    padding-block-end: calc(88px + env(safe-area-inset-bottom, 0px));
+  }
+
   .explorer-footer-inner {
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-rows: auto auto;
