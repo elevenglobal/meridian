@@ -7,9 +7,9 @@
     "related_searches": 1943
   },
   "outcomes": {
-    "issue": 130,
-    "supported": 164,
-    "unresolved": 88
+    "issue": 125,
+    "supported": 166,
+    "unresolved": 91
   },
   "cases": [
     {
@@ -2024,9 +2024,9 @@
       "id": "2254753215",
       "title": "Strike and funeral dates in Mawasi tent captions, January 2026",
       "outcome": "issue",
-      "summary": "The caption uses January 9 for both strike and funeral. Contemporaneous reporting dates the tent strike to January 8.",
+      "summary": "Getty puts the Al-Mawasi tent strike on the funeral date. Same-day reporting places the strike on January 8.",
       "notes": {
-        "Assessment": "Reuters dates the wider hostilities and tent strike to January 8. Anadolu’s reporting also distinguishes two January 8 tent attacks. The Getty funeral date of January 9 is compatible with the aftermath. The exact membership and age breakdown of the group remain unverified.",
+        "Assessment": "WAFA reported the Al-Abadla tent strike on January 8, 2026. AP separately documented the funeral at Nasser Hospital on January 9. Anadolu reported a separate Al-Mawasi tent strike in Al-Attar on January 8. Keeping the dates and sites distinct is necessary to match the deaths and the military response.",
         "Incident evidence": "WAFA’s January 8 report places the attack at a tent sheltering members of the Al-Abadla family. AP’s interviews and photos support the January 9 Nasser funeral and the deaths of three children. One set of Getty captions gives the funeral date as the strike date. Another describes two children. A separate tent attack in Al-Attar that day must remain distinct.",
         "Israeli response and investigation": "The IDF published an account of a response to a failed projectile launch, and OCHA records the broader military response. The public material reviewed does not specifically identify the family tent as that launch site, establish the intended target at the tent, or document an inquiry into the named casualties.",
         "Advance warning": "The public statements reviewed give no dated notice matched to this tent. Household receipt, available time and route remain unverified.",
@@ -3107,11 +3107,11 @@
     {
       "id": "2229551164",
       "title": "Mahmoud Suhail al-Dabbeh at Al-Shifa, August 2025",
-      "outcome": "issue",
-      "summary": "Getty gives August 16 as the death date. Sanad cites hospital sources saying he died August 15, before the dated August 16 funeral.",
+      "outcome": "unresolved",
+      "summary": "Hospital reporting supports Mahmoud al-Dabbeh's death and malnutrition. The individual causes remain unresolved.",
       "notes": {
-        "Assessment": "WAFA footage identifies the 16-year-old, cerebral palsy and malnutrition. Sanad cites Al-Shifa sources as dating death to the prior evening. Getty dates the death to the funeral date. IPC’s area analysis provides context for severe food deprivation. The available documentation does not separate the medical contribution of each factor.",
-        "Incident evidence": "WAFA footage documents Mahmoud, cerebral palsy and malnutrition. Sanad’s hospital sourcing dates the death to the evening before the Getty funeral caption. A regional IPC assessment documents severe food deprivation. The individual contribution of nutrition and medical conditions remains unverified.",
+        "Assessment": "WAFA footage identifies Mahmoud al-Dabbeh and documents cerebral palsy and malnutrition. Sanad cites Al-Shifa sources saying he died on the evening of August 15, one day before the date given by Getty. The available records leave the respective contributions of nutrition, illness and care access uncertain.",
+        "Incident evidence": "IPC documents severe food deprivation in the area. The clinical record and evidence connecting decisions about aid access to this individual death remain unavailable.",
         "Israeli response and investigation": "COGAT disputed the IPC’s August 2025 famine assessment in a submission reproduced in the ICJ record. Its population-level response does not resolve Mahmoud’s individual medical history. A case-specific Israeli response was not identified.",
         "Advance warning": "The documented event is a medical death. A strike-warning assessment would require evidence of a separate strike associated with the death, which the reviewed sources do not identify.",
         "Conduct evidence": "The public sources do not contain an individual clinical or aid-access record showing what food, medication, transport or medical care was available to this child, or which party constrained access in his specific case.",
@@ -4520,16 +4520,15 @@
     },
     {
       "id": "525111494",
-      "title": "Gaza City morgue catalog-date discrepancy, July 2014",
-      "outcome": "issue",
-      "summary": "Six Getty creation fields say July 19. Their captions state that two children died during shelling on the morning of July 20 before the morgue scenes.",
+      "title": "Two children at a Gaza City morgue, July 2014",
+      "outcome": "unresolved",
+      "summary": "The July 20 shelling is documented. The two children in the morgue series remain unidentified.",
       "notes": {
-        "Assessment": "All six NurPhoto entries repeat the adjacent-date discrepancy. PCHR documented heavy shelling on July 20 and casualties in eastern Gaza City. Its reporting does not identify the two children, aged five and nine, described in the captions.",
-        "Incident evidence": "All six Getty creation dates precede the July 20 incidents described in the captions. PCHR and UN investigators document heavy fighting and civilian casualties in eastern Gaza City, but those records do not identify the two children described in this particular series.",
+        "Assessment": "Six NurPhoto captions refer to two children killed in shelling on the morning of July 20, 2014. Getty lists July 19 as their creation date. PCHR and UN investigators document civilian casualties on July 20. The available records leave the children's names, the specific strike and the reason for the date discrepancy open.",
         "Israeli response and investigation": "Contemporary reporting quotes the military’s account of its fight in Shuja’iyya and the wider evacuation context. No incident-level response can be assigned to the two children until their identities and place of injury are corroborated.",
         "Advance warning": "UN investigations record area evacuation messages. The uncertainty over the exact incident prevents a household receipt or timing assessment.",
         "Conduct evidence": "No reliable source in the reviewed material shows the children’s movements, anyone directing them or any obstruction to leaving. Generic area-level claims cannot establish an individual case.",
-        "Evidence still needed": "Find an agency submission or independent frame match that names the people and distinguishes the date of exposure from the date of the hospital scene."
+        "Evidence still needed": "Find an original agency record or independent image or intake record identifying the children and their place of injury."
       },
       "sources": [
         {
@@ -6623,16 +6622,16 @@
     },
     {
       "id": "1232897267",
-      "title": "Butheina Obeid photo date, May 2021",
+      "title": "Butheina Obeid's death and the reported munition, May 2021",
       "outcome": "issue",
-      "summary": "Getty lists May 15, 2021 as the creation date. The AFP caption dates the morgue scene May 16, 2021. The catalog does not explain the difference.",
+      "summary": "The caption attributes Butheina Obeid's death to an Israeli airstrike. Field investigators report an unidentified munition.",
       "notes": {
-        "Assessment": "The listing gives two adjacent dates for the photograph. The caption separately says Butheina Obeid was killed the preceding night. The reported strike date and the photograph date are distinct fields.",
-        "Incident evidence": "WAFA and the Airwars incident reconstruction identify Butheina Mahmoud Obeid and place her death in Jabalia on the evening of May 14. Reports differ in wording about shrapnel and the weapon, and the Getty fields disagree about the later image date. The strike date should be kept separate from the mourning scene.",
+        "Assessment": "WAFA reported Butheina's death in Jabalia on May 14, 2021. Defence for Children International–Palestine, cited by Airwars, recorded a rocket-propelled grenade and could not identify who fired it. Getty lists the morgue photograph's creation date as May 15, while its AFP caption dates the scene May 16.",
+        "Incident evidence": "The sources identify the child and the hospital. The records support May 14 as the date of death. The exact date of the morgue photograph remains open.",
         "Israeli response and investigation": "The examined public records did not provide an Israeli military finding specific to Butheina or the impact at her family’s location.",
         "Advance warning": "No case-specific warning or evidence of delivery was identified. The materials do not establish whether there was time and a route to leave.",
         "Conduct evidence": "The accounts describe a child harmed by fragments near or at home. No source in the review identifies coercion or deliberate movement of the child into danger.",
-        "Evidence still needed": "Obtain original medical and site records to resolve munition attribution, the precise place of injury and any warning record."
+        "Evidence still needed": "Seek primary munition evidence or an incident-specific investigation to resolve attribution."
       },
       "sources": [
         {
@@ -9274,15 +9273,15 @@
     {
       "id": "80035953",
       "title": "Mohammed al-Borai at Al-Shifa, February 2008",
-      "outcome": "issue",
-      "summary": "AFP describes a six-month-old infant. Al Mezan and OCHA give seven months. Three listings have February 28 creation dates and February 27 caption dates.",
+      "outcome": "supported",
+      "summary": "Field records corroborate Mohammed al-Borai's death in the February 27, 2008 strike.",
       "notes": {
-        "Assessment": "Independent humanitarian reports corroborate the February 27 strike on Gaza City’s Interior Ministry. Al Mezan names the infant and says debris struck the home opposite the ministry. The Washington Post independently reported the strike and infant death. The three disputed creation dates are for Mohammed Abed’s AFP frames. Six other listings show February 27 as both caption and creation date.",
-        "Incident evidence": "OCHA, Al Mezan and the Washington Post document strikes on the Interior Ministry. Al Mezan places the infant in a home opposite the ministry, where debris caused harm. The Getty metadata and caption dates are inconsistent for three of the nine listings.",
+        "Assessment": "Al Mezan identifies Mohammed al-Borai and reports that debris struck his home opposite Gaza City's Interior Ministry. OCHA also records the death. AFP calls him six months old, while Al Mezan and OCHA give seven months. Three Getty listings date the photograph one day later than the caption. The sources agree on the child and the strike date.",
+        "Incident evidence": "The February 27 strike and the infant's death are documented in contemporary reporting. The precise age and capture time of the three frames remain open.",
         "Israeli response and investigation": "Contemporary coverage records the wider Israeli military operation. A public Israeli inquiry specifically addressing the infant’s death and precautions for the opposite home was not located.",
         "Advance warning": "Nearby organizations described vacating an office because of concern about attacks. Their departure does not establish an official warning to the household across from the ministry.",
         "Conduct evidence": "The evidence puts the child in a neighboring home. It does not show relatives or an armed group deliberately using that home to put him in danger.",
-        "Evidence still needed": "Seek the official targeting record, confirmation of any notice to neighbors, and the hospital’s date and age record."
+        "Evidence still needed": "Check whether an official targeting record or a warning to the household survives."
       },
       "sources": [
         {
@@ -10671,16 +10670,20 @@
       "id": "2223743292",
       "title": "Jadallah family at Nasser Hospital, July 2025",
       "outcome": "issue",
-      "summary": "Sources give different calendar dates for a strike reported around midnight.",
+      "summary": "Getty dates the Jadallah strike July 10. The father places it on the evening of July 9, before the July 10 funeral.",
       "notes": {
-        "Assessment": "AP documented the family at Nasser Hospital through a firsthand account. Reuters independently photographed the scene. Getty dates the attack July 10, while AP refers to Wednesday night, July 9. Reuters describes it as overnight.",
-        "Incident evidence": "AP’s on-scene interview and Reuters’s independent photography document the family’s Nasser aftermath. AP’s Wednesday-night wording and Getty’s July 10 date can refer to the same overnight period.",
+        "Assessment": "Majdi Jadallah told PCHR he was at home in Khan Younis refugee camp at about 9:45 p.m. on July 9 when the events leading up to the strike began. His account places the impact that evening. AP independently reports Wednesday night, July 9. Reuters and AP document the family at Nasser Hospital on July 10.",
+        "Incident evidence": "The July 10 hospital photographs match the aftermath of the July 9 strike described by Jadallah. His account also describes searches and recovery continuing past midnight.",
         "Israeli response and investigation": "No public Israeli statement or inquiry naming this family and strike was located in the reviewed material.",
-        "Advance warning": "OCHA documents displacement orders issued July 2–9 for parts of Khan Younis and Gaza. The family’s exact strike site and time must be established before the applicable block and any household notice can be tested.",
-        "Conduct evidence": "Firsthand evidence identifies the family and its loss. It supplies no verified facts that someone directed the children to the site after notice or prevented them from leaving.",
-        "Evidence still needed": "Pin down the hour and address, find the incident response and compare a dated order with testimony from the occupants."
+        "Advance warning": "Jadallah said he knew of an Israeli order to evacuate the camp in early July. He said financial hardship, lack of shelter and limited mobility kept him from leaving. OCHA separately records July 4, 6 and 8 orders for parts of Khan Younis. The specific order he received and any strike-specific notice remain unverified.",
+        "Conduct evidence": "Jadallah describes where his family was before the strike and why he stayed after the area warning.",
+        "Evidence still needed": "Find the original evacuation notice and delivery record for the camp, and check for any impact-specific warning or inquiry."
       },
       "sources": [
+        {
+          "label": "Majdi Jadallah's testimony to PCHR",
+          "url": "https://pchrgaza.org/in-a-single-moment-i-lost-my-wife-and-children-and-was-left-alone/"
+        },
         {
           "label": "AP footage and interview",
           "url": "https://www.youtube.com/watch?v=uo6G1bB6ldY"
@@ -10954,9 +10957,9 @@
       "id": "2254285445",
       "title": "Dana Abu Maarouf and Ahmed Qudra, January 2026",
       "outcome": "issue",
-      "summary": "Getty appears to use the funeral date as the date of the strike.",
+      "summary": "The caption dates the strike January 6. AP reported the deaths on January 5, and WAFA photographed the January 6 funeral.",
       "notes": {
-        "Assessment": "Both captions date the Nasser morgue scene and the Mawasi tent strike to January 6. AP published on January 5, citing Nasser officials about a same-day strike in Mawasi that killed a five-year-old and her uncle. AP separately reports an Israeli military account of striking a militant and says the military did not confirm whether it was the same incident. WAFA independently documented the funeral on January 6 and identified both victims.",
+        "Assessment": "Nasser Hospital officials told AP that Dana Abu Maarouf and Ahmed Qudra were killed in a January 5, 2026 strike. WAFA named both at their January 6 funeral. The IDF told AP it struck a militant and left the connection between that statement and the fatal strike unconfirmed.",
         "Incident evidence": "AP reported the death of a five-year-old and her uncle on January 5, citing Nasser officials. WAFA names Dana and Ahmed in the January 6 funeral coverage. Getty’s date can describe the mortuary scene and overstates the date of the underlying attack.",
         "Israeli response and investigation": "The IDF told AP it struck a militant it described as an imminent threat. It did not confirm that its statement referred to the strike that killed Dana and Ahmed. No published investigation into the named deaths was located.",
         "Advance warning": "No verified notice has been tied to these victims or the exact site. A target explanation after a strike does not establish advance delivery.",
@@ -11008,12 +11011,11 @@
     },
     {
       "id": "2205365541",
-      "title": "Nasser funeral caption naming Omar, March 2025",
-      "outcome": "issue",
-      "summary": "The creation date in Getty’s structured metadata differs from the date in its caption.",
+      "title": "Nasser Hospital mourning for a child named Omar, March 2025",
+      "outcome": "unresolved",
+      "summary": "The Nasser Hospital captions name Omar. The child's full identity and the strike remain unverified.",
       "notes": {
-        "Assessment": "Getty places a father mourning his three-year-old child at Nasser on March 20 and attributes the death to overnight bombardment. OCHA and PCHR report several overnight incidents in the Khan Younis area, including a child death in Abasan al-Kabira. Getty gives March 19 as the creation date and March 20 as the upload date, while the caption dates the scene March 20. A second dpa frame identifies the mother, repeats the March 20 caption date and lists March 20 as its creation date. The conflict is specific to the frame whose structured date is March 19.",
-        "Incident evidence": "The Getty caption describes a father mourning a three-year-old after overnight attacks. PCHR and OCHA document separate incidents in the area, including child casualties. Different image dates and unnamed addresses prevent confident assignment to one incident.",
+        "Assessment": "Two dpa captions date mourning at Nasser Hospital to March 20, 2025. One listing gives March 19 as its creation date and March 20 as its upload date. The companion frame gives March 20 as the creation date. PCHR and OCHA document overnight strikes in the area. The photographs have yet to be matched to a named casualty in those records.",
         "Israeli response and investigation": "No Israeli response and targeting account was matched to the named child. The area notices and wider operational statements do not identify his incident.",
         "Advance warning": "The UN reports March 19 leaflets and a new March 20 order affecting parts of the area. Their timing relative to the reported overnight strike, the family’s address and evidence of delivery remain unresolved.",
         "Conduct evidence": "No evidence reviewed documents what an adult or group directed this child to do or whether anyone stopped the family leaving. The notices define an address and timing check.",
@@ -12159,15 +12161,15 @@
     {
       "id": "2192297786",
       "title": "Al-Mawasi tent deaths and Nasser Hospital, January 2025",
-      "outcome": "issue",
-      "summary": "One Getty frame has a January 8 creation date and a January 7 caption date. The capture day remains unresolved.",
+      "outcome": "supported",
+      "summary": "Hospital reporting supports five child deaths in the January 7 Al-Mawasi tent strike.",
       "notes": {
-        "Assessment": "The Nasser Hospital children’s ward director told AP that five children were killed in one tent in a displaced-persons camp in Al-Mawasi. UNICEF dated five reported child deaths in Al-Mawasi to January 7. This supports the caption’s main incident claim. Two Doaa Albaz frames document burial preparations and the hospital mortuary in the same Anadolu series. The AP interview with the ward director is independent of that series. An additional Doaa Albaz frame in the same series has a January 8 catalog creation date and a caption datelined January 7. The catalog’s submitted date is January 7.",
-        "Incident evidence": "AP cites the Nasser children’s ward director on five child deaths at a tent. UNICEF independently reported five children killed in Al-Mawasi on January 7. A related Getty metadata field gives January 8, while its visible caption and submitted date give January 7.",
+        "Assessment": "The Nasser Hospital children's ward director told AP that five children were killed in an Al-Mawasi tent. UNICEF dates the reported deaths to January 7. One frame in the Anadolu series has a January 8 Getty creation date and a January 7 dateline and submission date. The capture time for that frame remains unknown.",
+        "Incident evidence": "AP's interview with the ward director supports the main incident described by Anadolu. The exact identities of the children in the individual frames remain unverified.",
         "Israeli response and investigation": "AP reports the Israeli military’s assertion that it targeted militants and took precautions in the relevant strikes. The statement in the dispatch does not name the children, explain the specific tent impact or identify a public inquiry.",
         "Advance warning": "UNICEF describes Al-Mawasi as designated safe by Israel, while AP said it was unclear whether this specific impact was within the designated area. No notice or evidence of family receipt was matched to the tent.",
         "Conduct evidence": "The records place the children at a displacement tent. The military’s general attribution of civilian harm to Hamas does not establish that any individual directed these children there or prevented departure. Local boundaries and the family’s displacement history remain relevant.",
-        "Evidence still needed": "Verify the position of the tent against the dated humanitarian-area map, seek an incident-level military response and look for firsthand family evidence on notice and relocation."
+        "Evidence still needed": "Match the exact tent site to the humanitarian-area map and check for a warning or incident-specific military account."
       },
       "sources": [
         {
