@@ -23,7 +23,7 @@ The November 2026 release covers **382 Getty cases** across **3,049 photo listin
 
 | Investigation | Evidence covered |
 | --- | --- |
-| [Getty photographic authenticity](https://elevenglobal.net/meridian/getty-review.html) | Caption checks, incident evidence, and image provenance. |
+| [Getty photographic authenticity](https://elevenglobal.net/meridian/getty-review.html) | Caption checks, image provenance, and [evacuation notice evidence](https://elevenglobal.net/meridian/getty-review.html?evidence=prior-notice#cases). |
 | [Civilian infrastructure destruction](https://elevenglobal.net/meridian/infra-review.html) | Timelines, before-and-after imagery, and damage assessments. |
 | [ICC war-crimes allegations](https://elevenglobal.net/meridian/icc-review.html) | Warrant status, public court filings, and incident reviews. |
 | [Humanitarian aid restrictions](https://elevenglobal.net/meridian/aid-review.html) | Aid crossings, food distribution, and evidence of deprivation. |
