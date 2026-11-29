@@ -1,6 +1,6 @@
 {
   "title": "Gaza photo and incident review",
-  "reviewed_on": "2026-11-28",
+  "reviewed_on": "2026-11-29",
   "coverage": {
     "listings": 3049,
     "original_search": 1106,
@@ -8,8 +8,8 @@
   },
   "outcomes": {
     "issue": 130,
-    "supported": 163,
-    "unresolved": 89
+    "supported": 164,
+    "unresolved": 88
   },
   "cases": [
     {
@@ -3471,17 +3471,28 @@
     {
       "id": "2221319274",
       "title": "Reported strike near Al-Ansar prison, June 25, 2025",
-      "outcome": "unresolved",
-      "summary": "Independent report matches five deaths including a child near Ansar. The journalist and exact photo link remain open.",
+      "outcome": "supported",
+      "summary": "Five deaths near Ansar, including a child and photojournalist Mahmoud Abu Sharbi, are supported by contemporary accounts.",
       "notes": {
-        "Assessment": "Al Jazeera's contemporaneous report cites a medical source for five people killed, including a woman and child, in a June 25 strike on displaced people in the vicinity of Ansar roundabout in western Gaza City. It cites Al-Shifa doctors on the severity of injuries. This strongly supports the date, area, toll and child detail. It does not identify a journalist, link the photographed funeral, or establish the exact relation between the roundabout and former prison landmarks. Die Zeit and Middle East Monitor distribute the same Anadolu caption.",
-        "Incident evidence": "Al Jazeera's contemporaneous report cites a medical source for five people killed, including a woman and child, in a June 25 strike on displaced people in the vicinity of Ansar roundabout in western Gaza City. It cites Al-Shifa doctors on the severity of injuries. This strongly supports the date, area, toll and child detail. It does not identify a journalist, link the photographed funeral, or establish the exact relation between the roundabout and former prison landmarks. Die Zeit and Middle East Monitor distribute the same Anadolu caption.",
-        "Israeli response and investigation": "No case-specific Israeli response was matched. IFJ and CPJ roster checks did not provide a named journalist for this incident, with differences in register coverage.",
-        "Advance warning": "No public notice matched the precise prison-area location and time or a named recipient.",
-        "Conduct evidence": "The catalogue describes hospital aftermath. The media register identifies a possible lead for the journalist and leaves the child’s identity and circumstances open.",
-        "Evidence still needed": "Identify the reported journalist, verify equivalence of the two landmarks at this exact strike site, and link the five fatalities to the Al-Shifa funeral."
+        "Assessment": "Wattan named Mahmoud Issa Abu Sharbi among five people killed in an Israeli strike near the Ansar government compound on June 25, 2025, including a woman and a child. Al Jazeera cited a medical source for five deaths, including a woman and a child, near Ansar roundabout that day. MADA identified Abu Sharbi as a photojournalist who worked with Al-Araby TV. The published evidence leaves the identities of the people shown at the funeral unverified.",
+        "Incident evidence": "Abu Sharbi's cousin told MADA that an Israeli airstrike hit the residential building where the journalist was staying near Ansar prison in western Gaza City at about 12:10 p.m. Wattan's local sources described a strike on a gathering near the training college in the Ansar compound. The accounts agree on the date and general area. The exact impact site remains open.",
+        "Israeli response and investigation": "The review located no case-specific Israeli statement or inquiry. The intended target remains unverified.",
+        "Advance warning": "The review located no advance warning tied to the June 25 strike. MADA reported that Abu Sharbi had moved from northern Gaza months earlier following an Israeli evacuation order.",
+        "Evidence still needed": "Obtain an intake or funeral record linking the five deaths to the Al-Shifa photographs, and an incident record that identifies the exact impact site."
       },
       "sources": [
+        {
+          "label": "MADA interview with Mahmoud Abu Sharbi's cousin",
+          "url": "https://www.madacenter.org/en/article/1521/"
+        },
+        {
+          "label": "Wattan's June 25 casualty report",
+          "url": "https://www.wattan.net/ar/news/464795.html"
+        },
+        {
+          "label": "Al Jazeera's same-day medical-source reporting from Ansar roundabout",
+          "url": "https://www.aljazeera.net/news/2025/6/25/67-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D8%B2%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9"
+        },
         {
           "label": "OCHA June incident chronology",
           "url": "https://www.ochaopt.org/content/humanitarian-situation-update-302-gaza-strip"
@@ -3489,10 +3500,6 @@
         {
           "label": "Palestinian government register of journalists reported killed",
           "url": "https://www.pead.ps/files/image/2025/Pdf/War%20on%20the%20Media.pdf"
-        },
-        {
-          "label": "Al Jazeera's same-day medical-source reporting from Ansar roundabout",
-          "url": "https://www.aljazeera.net/news/2025/6/25/67-%D8%B4%D9%87%D9%8A%D8%AF%D8%A7-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D8%B2%D8%B1-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9"
         },
         {
           "label": "Anadolu caption syndicated in Die Zeit",
