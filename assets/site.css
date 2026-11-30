@@ -599,6 +599,19 @@ a:focus-visible { outline: 2px solid var(--accent2); outline-offset: 4px; }
   padding: 10px 12px;
 }
 
+.infra-image-sequence {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+
+@media (max-width: 760px) {
+  .infra-image-sequence {
+    grid-template-columns: 1fr;
+  }
+}
+
 .infra-satellite-frame {
   position: relative;
   aspect-ratio: 3 / 2;
