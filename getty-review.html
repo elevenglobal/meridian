@@ -91,6 +91,7 @@ li{margin:3px 0;overflow-wrap:anywhere} .release-checksum{overflow-wrap:anywhere
 <p class="quiet">The listings include 1,106 IDs matched to the original search and 1,943 from related searches. The review used public captions and sources. Original image files and pixel-level authenticity were outside its scope.</p>
 <p class="quiet">A prior area notice counts when its published boundaries cover the incident location and it predates the event. Case notes give the delivery method when documented and identify any reported receipt, opportunity to leave or strike-specific warning.</p>
 <p class="quiet">Use the official evidence filter to find confirmed prior area notices, uncertain matches and notices issued later. Each result links to the records behind its finding.</p>
+<p class="quiet">Cases are ordered by the dates shown in their titles. Some titles give only a month.</p>
 <h2>Additional image provenance examples</h2><p class="quiet">These separate examples are outside the Getty case count.</p><details><summary><strong>Ghouta, Syria, 2013 · Relabeled as Gaza</strong></summary><div class="sources"><p>AFP traced the same image circulated as a Gaza casualty photo in October 2023 to 2013 publications and to the Shaam News Network image distributed by AFP. The original caption dates it to August 21, 2013, in eastern Ghouta, Syria.</p><ul><li><a href="https://factcheck.afp.com/doc.afp.com.33YE6H2" target="_blank" rel="noopener noreferrer">AFP reverse-search investigation and original caption</a></li></ul></div></details><details><summary><strong>Aleppo, Syria, 2016 · Reused in a false staging allegation</strong></summary><div class="sources"><p>AFP recovered the original image sequence and interviewed photographer Ameer al-Halbi. It shows different people carrying the same child during one rescue in Aleppo on August 27, 2016. Reuters photographed the rescue from another camera. Later posts falsely described the pictures as staged by Hamas.</p><ul><li><a href="https://factcheck.afp.com/doc.afp.com.33ZG84E" target="_blank" rel="noopener noreferrer">AFP original frames and photographer interview</a></li></ul></div></details><details><summary><strong>Child under rubble · Earlier publication and suspected AI</strong></summary><div class="sources"><p>AFP reported a TinEye match to an online copy from February 2023, months before the war began in October. That date contradicts claims it depicts the later war. An expert and an AI detection tool found signs of synthetic generation. The original file or generator record remains unverified.</p><ul><li><a href="https://factcheck.afp.com/doc.afp.com.343V9H6" target="_blank" rel="noopener noreferrer">AFP reverse-image search and forensic analysis</a></li></ul></div></details>
 <details class="release-checksum"><summary><strong>Release information</strong></summary><div class="sources">Release content SHA-256 <code>3113c8a880636fbfc0a58fb734de117e17996e4da4a53afcda49d042f248173f</code></div></details>
 </main>
@@ -103,7 +104,7 @@ li{margin:3px 0;overflow-wrap:anywhere} .release-checksum{overflow-wrap:anywhere
 </footer>
 <script type="module">
 async function loadCaseGroups() {
-  const response = await fetch('data/getty-case-groups.json');
+  const response = await fetch('data/getty-case-groups.json?v=a11d732516a0');
   if (!response.ok) throw new Error(`Case data returned ${response.status}`);
   const groups = await response.json();
   if (typeof groups !== 'string' || !groups) throw new Error('Missing case groups');
@@ -117,11 +118,18 @@ const evidenceKind = document.querySelector('#evidence-kind');
 const typeControl = document.querySelector('#issue-type-control');
 const buttons = [...document.querySelectorAll('[data-status]')];
 const highlights = document.querySelector('#highlights');
+const caseList = document.querySelector('#case-list');
 const groups = [...document.querySelectorAll('[data-group]')].map(group => ({
   group,
   total: group.querySelector('.group-total'),
+  container: group.querySelector('.case-group-rows'),
   rows: [...group.querySelectorAll('.case')].map(row => ({row, text: (row.textContent + ' ' + row.id).toLowerCase()})),
 }));
+const chronologicalRows = [...caseList.querySelectorAll('.case')]
+  .sort((a, b) => Number(a.dataset.order) - Number(b.dataset.order));
+const allCases = document.createElement('div');
+allCases.hidden = true;
+caseList.append(allCases);
 let status = 'issue';
 function filterCases(resetGroups = false) {
   const query = search.value.trim().toLowerCase();
@@ -136,7 +144,7 @@ function filterCases(resetGroups = false) {
         || (evidence !== 'all' && !row.dataset.evidence.split(' ').includes(evidence)) || !text.includes(query);
       if (!row.hidden) matches++;
     }
-    group.hidden = matches === 0;
+    group.hidden = status === 'all' || matches === 0;
     total.textContent = matches;
     visible += matches;
     if (matches && (query || type !== 'all' || evidence !== 'all')) group.open = true;
@@ -147,6 +155,12 @@ function filterCases(resetGroups = false) {
   document.querySelector('#count').textContent = visible === 0 ? 'No cases match these filters.' : `${visible} ${visible === 1 ? 'matching case' : 'matching cases'}`;
 }
 function selectStatus(value) {
+  if (value === 'all' && status !== 'all') {
+    allCases.append(...chronologicalRows);
+  } else if (value !== 'all' && status === 'all') {
+    for (const {container, rows} of groups) container.append(...rows.map(({row}) => row));
+  }
+  allCases.hidden = value !== 'all';
   status = value;
   issueType.value = 'all';
   for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.status === status));
